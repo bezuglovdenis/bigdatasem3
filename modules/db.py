@@ -34,3 +34,10 @@ def run_sql_file(filename: str) -> None:
 def query_df(sql: str, params: dict | None = None) -> pd.DataFrame:
     with get_engine().connect() as conn:
         return pd.read_sql(text(sql), conn, params=params)
+
+
+def execute(sql: str, params: dict | None = None):
+    """Выполняет одиночный запрос/команду в транзакции, возвращает первую строку результата (если есть)."""
+    with get_engine().begin() as conn:
+        res = conn.execute(text(sql), params or {})
+        return res.first() if res.returns_rows else None

@@ -1,0 +1,1056 @@
+row_id,user_id,track,artist,genre,city,listen_time,day_name,dt,batch_id
+3000000,6D119D47,Yo Soy Puertorriqueño,Olga Tanon,easy,Saint-Petersburg,20:20:17,Friday,2026-05-01,batch_03_fix
+3000001,D52413A9,Histoire Ordinaire,Moderne,frankreich,Moscow,13:49:43,Friday,2026-05-01,batch_03_fix
+3000002,A0A58B42,I Wanna Be Your Man,Hunter,conjazz,Moscow,09:25:23,Monday,2026-04-20,batch_03_fix
+3000003,C4DBE6D3,Happy,Jonathan Laurince,pop,Saint-Petersburg,14:05:10,Monday,2026-04-06,batch_03_fix
+3000004,3F3B43EF,Habanera: Carmen,Angela Bonfitto,post,Moscow,21:04:41,Wednesday,2026-04-15,batch_03_fix
+3000005,EBF41298,Jenny Chicken,Kate Mcmayland and Her Orchestra,world,Moscow,08:21:07,Friday,2026-04-24,batch_03_fix
+3000006,0CCBA776,Lost Horizon 6,Old Hours,russian,Moscow,13:19:15,Monday,2026-04-13,batch_03_fix
+3000007,0A46A266,Vampire of Vienna,The Nightchild,tango,Moscow,21:24:33,Friday,2026-04-10,batch_03_fix
+3000008,F6C9F001,If I Ain't Got You,Ukulele Lovers,jazz,Moscow,09:59:01,Friday,2026-04-24,batch_03_fix
+3000009,BAAAEFF7,Астрология,Александра Гуркова,middle,Moscow,08:40:17,Wednesday,2026-04-15,batch_03_fix
+3000010,FAC79F26,La bachata,Mauro Ferrara,pop,Saint-Petersburg,08:45:32,Wednesday,2026-04-08,batch_03_fix
+3000011,17A44482,Bona Sera Signorina,Ray Ellington,latin,Moscow,09:58:49,Wednesday,2026-04-29,batch_03_fix
+3000012,344E56F3,Time Bandit,Nick Chacona,dance,Saint-Petersburg,13:23:25,Monday,2026-04-20,batch_03_fix
+3000013,00C2E39B,16 Toneladas (Sixteen Tons),Noriel Vilela,world,Saint-Petersburg,13:06:44,Wednesday,2026-04-15,batch_03_fix
+3000014,D83C2F62,В лунном сиянии,Ансамбль народной музыки «Новгородская Мозаика»,folk,Saint-Petersburg,21:51:03,Monday,2026-04-06,batch_03_fix
+3000015,24DA2DE8,Favorite Song,Maya Azucena,melodic,Saint-Petersburg,14:36:25,Wednesday,2026-04-15,batch_03_fix
+3000016,0E267F9A,Tsunami Surfers,Bondage Fairies,electronic,Saint-Petersburg,13:58:01,Monday,2026-04-06,batch_03_fix
+3000017,BA4FDD7E,"Come Together (From the Movie ""Armageddon"")",Christmas Music,pop,Moscow,20:22:37,Monday,2026-04-27,batch_03_fix
+3000018,656A58EC,Sonata for solo Violin: VI. Fuga,Wandy Tworek,marschmusik,Moscow,13:00:42,Monday,2026-04-27,batch_03_fix
+3000019,BA660891,Ya Omre Ana,Miami Band,breaks,Moscow,21:24:36,Friday,2026-04-24,batch_03_fix
+3000020,BCED8B62,Crimson Night 90,Little Lights,german,Saint-Petersburg,14:21:18,Monday,2026-04-13,batch_03_fix
+3000021,5DCB9CBC,Leave A Light On,Wideawake,rock,Moscow,08:10:48,Monday,2026-04-20,batch_03_fix
+3000022,8D63C93B,Distant Shadows 77,Silver Engines,alternative,Saint-Petersburg,21:46:23,Friday,2026-04-17,batch_03_fix
+3000023,35E6FA3C,Красная Шапочка,Ольга Тарасова Ирина Мазинг Ева Синельникова Владимир Попрыкин,southern,Saint-Petersburg,14:10:44,Friday,2026-05-01,batch_03_fix
+3000024,1800593A,You Take Half,Rob Bravery,fairytail,Moscow,20:22:06,Friday,2026-05-01,batch_03_fix
+3000025,AE79DD8A,Golden Echo 4,Black Lights,cantautori,Moscow,09:17:45,Monday,2026-04-27,batch_03_fix
+3000026,09AC302E,Wild Dance 92,Old Strangers,dance,Moscow,20:58:37,Friday,2026-04-10,batch_03_fix
+3000027,3E3DFB06,Maha Vishnu Gayathri Mantra,Shankara Sastry,ambient,Moscow,20:41:15,Friday,2026-04-10,batch_03_fix
+3000028,DEBFA9CC,Army of Freaks,Shift,dub,Moscow,08:40:47,Friday,2026-04-24,batch_03_fix
+3000029,92D1F7D3,Winter Waves 14,Royal Giants,electronic,Saint-Petersburg,20:53:05,Monday,2026-04-27,batch_03_fix
+3000030,BAAAEFF7,Djôrôlen / Union of Sun and Moon,Goat,funk,Moscow,21:31:57,Friday,2026-04-10,batch_03_fix
+3000031,07303CCB,Down with Love,Sara Gazarek,latin,Moscow,14:42:13,Wednesday,2026-04-08,batch_03_fix
+3000032,A3548C2B,Existential Crisis at the Cask 'N Flagon,A Loss For Words,posthardcore,Saint-Petersburg,08:31:06,Monday,2026-04-13,batch_03_fix
+3000033,FE19C4E3,"Original Sin (Theme from ""The Shadow"")",Taylor Dayne,emo,Moscow,09:31:05,Wednesday,2026-04-22,batch_03_fix
+3000034,E2182976,Try to Cry,April March,religious,Moscow,20:22:04,Wednesday,2026-04-08,batch_03_fix
+3000035,14E27671,Revelation From The Unknown,Hyobum Lim,idm,Moscow,08:25:43,Wednesday,2026-04-15,batch_03_fix
+3000036,94D8E221,Good Enough,Death in The Afternoon,pop,Saint-Petersburg,20:47:37,Monday,2026-04-06,batch_03_fix
+3000037,2A85BFE0,Know Better,Sean Leon,rockother,Saint-Petersburg,21:51:48,Friday,2026-04-24,batch_03_fix
+3000038,BA660891,Breakers Revenge,Beat Street,club,Moscow,09:14:05,Monday,2026-04-20,batch_03_fix
+3000039,3E49C948,Morning Class,Dusty Duck,karaoke,Saint-Petersburg,21:07:48,Friday,2026-04-10,batch_03_fix
+3000040,263985A0,Shady Hour,TIN,pop,Saint-Petersburg,20:30:35,Friday,2026-04-17,batch_03_fix
+3000041,5E4F1D7D,In einem Regen,Fanny Krug,fitness,Moscow,13:50:41,Wednesday,2026-04-08,batch_03_fix
+3000042,73084527,Everything,Derek Pope,rap,Moscow,09:36:51,Monday,2026-04-20,batch_03_fix
+3000043,171DA343,Walls,Ancient Methods,electronic,Moscow,14:59:27,Friday,2026-05-01,batch_03_fix
+3000044,5725CC7A,Crimson Horizon 37,Little Wolves,progmetal,Moscow,21:34:43,Friday,2026-04-10,batch_03_fix
+3000045,D4EB7037,Slob On My Knob,Triple Six Mafia,hiphop,Saint-Petersburg,13:31:37,Wednesday,2026-04-29,batch_03_fix
+3000046,B9D99CD4,Icarus,Emma Blackery,pop,Moscow,09:35:49,Monday,2026-04-06,batch_03_fix
+3000047,4C68A610,Vanishing Act,Early Winters,argentinetango,Moscow,21:59:06,Friday,2026-04-10,batch_03_fix
+3000048,D2E9BD36,A parole mie,Simone Patrizi,pop,Moscow,14:52:17,Monday,2026-04-27,batch_03_fix
+3000049,A2245FF4,Dinner Time,Passion Light,post,Moscow,15:27:06,Friday,2026-05-01,batch_03_fix
+3000050,9D52FF0E,Illumination,A-P-M Productions,pop,Saint-Petersburg,13:58:43,Friday,2026-05-01,batch_03_fix
+3000051,632985BD,Kirrilee,Empathy Test,anime,Saint-Petersburg,14:46:30,Monday,2026-04-13,batch_03_fix
+3000052,9A68A7A4,Ruins,Human Tetris,southern,Moscow,20:52:11,Wednesday,2026-04-22,batch_03_fix
+3000053,6A53E9FF,Good Vibrations,Ricky Reed,psychedelic,Moscow,21:45:20,Wednesday,2026-04-08,batch_03_fix
+3000054,552A2FB3,Hypnagogia,Emanuel Carpus,local,Moscow,14:00:45,Wednesday,2026-04-29,batch_03_fix
+3000055,4251CDC0,Poor Man's Gold,Jamestown Revival,singer,Moscow,08:09:33,Friday,2026-05-01,batch_03_fix
+3000056,22376773,Krad Eht Ni Legna,Nemesea,epicmetal,Saint-Petersburg,13:57:45,Friday,2026-04-10,batch_03_fix
+3000057,1C0A156A,Leap Of Faith [Chase and Status vocal],Hadouken!,dubstep,Moscow,14:04:17,Friday,2026-05-01,batch_03_fix
+3000058,0BCEA335,A Thousand Nights,Gregor Tresher,local,Moscow,09:04:48,Wednesday,2026-04-29,batch_03_fix
+3000059,8C006103,Electric Waves 5,Royal Sailors,club,Saint-Petersburg,21:24:39,Wednesday,2026-04-08,batch_03_fix
+3000060,5C338A65,Spiteful Eyes,Rise Among Rivals,videogame,Saint-Petersburg,14:43:18,Wednesday,2026-04-15,batch_03_fix
+3000061,864A7EA6,Suite From The Man Who Planted Trees,Paul Winter Consort & Jean Giono,world,Moscow,13:02:01,Wednesday,2026-04-08,batch_03_fix
+3000062,EAFBD705,Nisi dominus RV 608: Cum Dederit Dilectis Suis,La Tempesta,fitness,Saint-Petersburg,21:43:12,Friday,2026-04-17,batch_03_fix
+3000063,22418843,We Are,Kisma,dancehall,Moscow,20:20:12,Wednesday,2026-04-08,batch_03_fix
+3000064,C40AAD31,Robin Quivers,Mike Macharyas,children,Saint-Petersburg,13:00:10,Friday,2026-04-17,batch_03_fix
+3000065,1F35802A,Папа,MERZOTA,techno,Saint-Petersburg,09:34:05,Monday,2026-04-13,batch_03_fix
+3000066,DC11208B,Monday Monday,La femme verte,alternative,Saint-Petersburg,14:39:47,Monday,2026-04-27,batch_03_fix
+3000067,9430FFE8,Staring Down the Dust,Ten Commandos,chinese,Moscow,09:52:45,Friday,2026-04-17,batch_03_fix
+3000068,DEBED0E1,Bug Eyed and Blonde,Beach Baby,dance,Moscow,13:38:25,Friday,2026-04-10,batch_03_fix
+3000069,FAEA1F0B,Yo-A-O (Fight Song Of The Brunnen-G),Marty Simon,latino,Moscow,13:41:33,Friday,2026-05-01,batch_03_fix
+3000070,166388C1,March of the Dead,Peter Groskreutz,german,Moscow,20:24:34,Monday,2026-04-20,batch_03_fix
+3000071,CF28C6BE,I Think We'd Feel Good Together,Rob Thomas,dub,Saint-Petersburg,14:56:11,Monday,2026-04-20,batch_03_fix
+3000072,C63EA690,Equinox Ambience,Jonathan Goldman,estrada,Saint-Petersburg,09:46:19,Wednesday,2026-04-22,batch_03_fix
+3000073,A1B87085,The Surface (feat. Roniit),Trivecta,dark,Moscow,08:02:22,Friday,2026-04-24,batch_03_fix
+3000074,102A0499,U,DJ Seinfeld,contemporary,Saint-Petersburg,20:42:10,Monday,2026-04-13,batch_03_fix
+3000075,8C69B73F,Venus,Tasadi,orchestral,Moscow,08:51:18,Wednesday,2026-04-22,batch_03_fix
+3000076,D5D02BC1,Nobody's Fault But Mine,Beth Rowley,schlager,Moscow,13:41:12,Wednesday,2026-04-08,batch_03_fix
+3000077,52236E68,Mädel gib mir Deine Hand,Musikkorps der Luftwaffe II,marschmusik,Saint-Petersburg,14:37:50,Friday,2026-05-01,batch_03_fix
+3000078,227AF296,Seven Seconds,Latin System,dnb,Moscow,14:49:50,Friday,2026-05-01,batch_03_fix
+3000079,41E5AD59,Let Me Love,Boostee,urban,Moscow,14:04:41,Friday,2026-04-10,batch_03_fix
+3000080,CDA2DBC1,What Would You Do (feat. Willis Da Realest),T.T.M.F Ice Cream & Mo Magic,dub,Saint-Petersburg,08:37:14,Monday,2026-04-06,batch_03_fix
+3000081,EABCEAB1,Interstellar Flight,Intersigno,action,Moscow,13:44:29,Monday,2026-04-20,batch_03_fix
+3000082,79FEA413,The Money,Original Radio Cast,soundtrack,Saint-Petersburg,09:56:26,Monday,2026-04-20,batch_03_fix
+3000083,FF710BD9,Golden River 93,Northern Strangers,frankreich,Moscow,09:23:49,Monday,2026-04-27,batch_03_fix
+3000084,2686B968,Gubin Gubin,Swaraj,world,Saint-Petersburg,09:43:16,Wednesday,2026-04-22,batch_03_fix
+3000085,89AFA35E,Kid On The Mountain Set (Slip Jigs),The Drowsy Lads,slow,Moscow,08:51:27,Wednesday,2026-04-22,batch_03_fix
+3000086,5A1DB328,Because The Night,10000 Maniacs,ruspop,Moscow,08:10:37,Friday,2026-04-17,batch_03_fix
+3000087,AE5727B0,Limitation,East Forest,pop,Saint-Petersburg,20:03:09,Friday,2026-04-17,batch_03_fix
+3000088,E8339398,Free,JNL & Moses Mayes feat. Maiko Watson,old,Moscow,13:00:44,Wednesday,2026-04-29,batch_03_fix
+3000089,CA56C353,We Don't Dial 911,Anime Love Hotel,reggae,Moscow,14:03:01,Monday,2026-04-20,batch_03_fix
+3000090,262F64B5,The Hidden Sun,Nefesh,progmetal,Saint-Petersburg,08:53:14,Wednesday,2026-04-08,batch_03_fix
+3000091,F64E660B,Believe the Hype,Lookbook,ruspop,Moscow,20:39:40,Wednesday,2026-04-22,batch_03_fix
+3000092,5224B11B,Combien J'ai Ramé,Freeman,chamber,Moscow,14:04:33,Wednesday,2026-04-08,batch_03_fix
+3000093,0873EA7F,Neon Season 90,Northern Comets,techno,Saint-Petersburg,20:02:24,Friday,2026-04-17,batch_03_fix
+3000094,6ADB4E74,Wild Story 1,Northern Sailors,sport,Saint-Petersburg,08:37:47,Friday,2026-04-10,batch_03_fix
+3000095,67DAC002,Burning Light 56,Royal Sailors,rusrap,Moscow,13:34:57,Monday,2026-04-20,batch_03_fix
+3000096,8F514A84,Красавицы-умницы,Оля Краснова,pop,Saint-Petersburg,21:13:46,Monday,2026-04-27,batch_03_fix
+3000097,D3EC9953,Неон,TDAF,reggae,Moscow,14:06:27,Friday,2026-05-01,batch_03_fix
+3000098,8D6B9558,Lucky,Sturm und Drang,metal,Saint-Petersburg,13:07:41,Wednesday,2026-04-08,batch_03_fix
+3000099,5FA88CE8,Wild Train 60,The Strangers,folktronica,Saint-Petersburg,21:21:11,Wednesday,2026-04-15,batch_03_fix
+3000100,F399E9B7,My Chico,Sabrina,worldbeat,Moscow,14:00:43,Wednesday,2026-04-15,batch_03_fix
+3000101,095D8878,Slow Dance 25,Old Giants,schlager,Moscow,20:44:17,Monday,2026-04-27,batch_03_fix
+3000102,C8EDBEFE,Jazzy,Tassilo,classical,Saint-Petersburg,20:04:29,Friday,2026-04-24,batch_03_fix
+3000103,9D3CD12F,Miss Boo Nasty,dj knight atl,hiphop,Saint-Petersburg,09:13:56,Wednesday,2026-04-29,batch_03_fix
+3000104,1AE15ECA,Topsy Turvy,Paul Kandel,dub,Moscow,08:48:20,Monday,2026-04-06,batch_03_fix
+3000105,5F625B92,Kiki,Batts,electronic,Saint-Petersburg,08:41:48,Monday,2026-04-27,batch_03_fix
+3000106,B6FBDE79,The Same City,Arthur Meschian,gypsy,Moscow,08:01:17,Monday,2026-04-27,batch_03_fix
+3000107,AF7FA869,Save Me,Bridge,canzone,Saint-Petersburg,09:52:20,Monday,2026-04-20,batch_03_fix
+3000108,9E71B935,Not Quite Burning Bridges,Bunnygrunt,jewish,Moscow,08:53:46,Wednesday,2026-04-08,batch_03_fix
+3000109,A36F9865,Relentless,Brian Bromberg,choral,Moscow,14:44:52,Friday,2026-04-17,batch_03_fix
+3000110,333BBB3C,Liebe,Moop Mama,leftfield,Moscow,20:05:32,Friday,2026-05-01,batch_03_fix
+3000111,2035CB39,Personality,Johnny Mercer,country,Moscow,21:08:13,Monday,2026-04-13,batch_03_fix
+3000112,A63752A2,Весну у двоих не отнять,Андрей Весенин,korean,Saint-Petersburg,20:13:34,Monday,2026-04-20,batch_03_fix
+3000113,DFB32361,Птичий рынок,Сергей Матвеенко,folk,Saint-Petersburg,09:15:31,Wednesday,2026-04-15,batch_03_fix
+3000114,7C44EC6E,Манит взор,M-Town,southern,Saint-Petersburg,09:15:11,Wednesday,2026-04-29,batch_03_fix
+3000115,D2383BD0,Secret Society,Enigma,muslim,Moscow,20:00:54,Monday,2026-04-06,batch_03_fix
+3000116,8D271622,Surya Mantra,Naakhum,metal,Saint-Petersburg,20:32:42,Friday,2026-04-17,batch_03_fix
+3000117,1A348185,Anything Could Happen,The Clean,alternative,Moscow,09:38:53,Wednesday,2026-04-29,batch_03_fix
+3000118,ECCB9FB6,Denali,Culprit,melodic,Moscow,21:56:47,Monday,2026-04-06,batch_03_fix
+3000119,8F73A430,Boys Like Me,Courtney Act,funk,Moscow,20:00:29,Friday,2026-04-10,batch_03_fix
+3000120,2D5B968A,Walking In The Air,Chloe Agnew,bigroom,Saint-Petersburg,13:09:51,Wednesday,2026-04-08,batch_03_fix
+3000121,FB832AEB,Я не буду больше молодым,Виталий Кочетков,meditative,Moscow,08:58:07,Wednesday,2026-04-29,batch_03_fix
+3000122,0B4E6D13,Profite,Costello,balkan,Moscow,09:01:41,Monday,2026-04-06,batch_03_fix
+3000123,7AEB3964,Crimson River 6,Old Comets,western,Moscow,09:09:06,Monday,2026-04-27,batch_03_fix
+3000124,38BE6960,Under Water,Fareoh,rockabilly,Moscow,20:03:24,Monday,2026-04-06,batch_03_fix
+3000125,EDCB8226,Когда ты голая,Потёмковский,dance,Saint-Petersburg,14:34:28,Friday,2026-04-17,batch_03_fix
+3000126,F42DB107,THE SHOW MUST GO ON (F.Mercury),Various Artists - Azzurra Music,rock,Saint-Petersburg,20:06:44,Friday,2026-05-01,batch_03_fix
+3000127,F8B361DE,Luv Deluxe,Cinnamon Chasers,dance,Saint-Petersburg,09:24:47,Wednesday,2026-04-22,batch_03_fix
+3000128,03B176A2,Наше фото,Владимир Лёвкин Ольга Дворянцева,ruspop,Saint-Petersburg,13:14:55,Monday,2026-04-27,batch_03_fix
+3000129,3C222CF6,Takedown,LeBrock,electronic,Saint-Petersburg,21:46:26,Monday,2026-04-27,batch_03_fix
+3000130,813882E8,Payday,J Catalyst,melodic,Moscow,13:50:50,Monday,2026-04-20,batch_03_fix
+3000131,C7B2A4D1,Это ваша победа,Сергей Прищепа,traditional,Saint-Petersburg,20:46:12,Friday,2026-04-10,batch_03_fix
+3000132,C0E4F522,Ultra B+K,nora2r,opera,Moscow,21:51:23,Friday,2026-04-10,batch_03_fix
+3000133,934D0322,Wild Awake,Luigi Di Guida,retro,Moscow,14:08:43,Friday,2026-04-24,batch_03_fix
+3000134,56906DAC,Lohengrin WWV75,Nlpo,soundtrack,Saint-Petersburg,08:50:51,Monday,2026-04-13,batch_03_fix
+3000135,64A52780,Cat Food,Xcranium,rock,Saint-Petersburg,21:43:09,Monday,2026-04-06,batch_03_fix
+3000136,7AD222AB,Thief of Time,Man In A Room,choral,Moscow,08:39:31,Friday,2026-04-10,batch_03_fix
+3000137,77683233,Facebook,Александр Пушной,rusrock,Saint-Petersburg,08:39:10,Wednesday,2026-04-29,batch_03_fix
+3000138,B3F95B34,Shagael Laymoun,Mezdeke,world,Moscow,13:22:08,Wednesday,2026-04-22,batch_03_fix
+3000139,30472CB7,Promise,Dadon Royal,brazilian,Saint-Petersburg,14:40:42,Monday,2026-04-27,batch_03_fix
+3000140,72C4ED70,One Mint Julep,Poncho Sanchez,jazz,Saint-Petersburg,14:07:20,Monday,2026-04-27,batch_03_fix
+3000141,7ED5F658,Profile,Mikiko Yamamoto,numetal,Moscow,21:20:50,Friday,2026-05-01,batch_03_fix
+3000142,52243F42,Broken Echo 1,Silver Hours,indie,Saint-Petersburg,21:37:15,Friday,2026-04-17,batch_03_fix
+3000143,F8645FBC,Seaside,Mi Ka,electronic,Moscow,21:21:05,Wednesday,2026-04-22,batch_03_fix
+3000144,CDA89261,Put Him Out,Ms. Dynamite,southern,Moscow,08:42:19,Monday,2026-04-06,batch_03_fix
+3000145,1E304F4A,Patriotic Hatred,Blood Red Throne,metal,Moscow,14:11:15,Monday,2026-04-13,batch_03_fix
+3000146,FEA36F5F,Playas de Ensueño,Los Diplomáticos,dub,Moscow,13:04:33,Friday,2026-04-24,batch_03_fix
+3000147,3E20E17A,Till I Get It Right,Tom Jones,synthpop,Moscow,13:31:53,Wednesday,2026-04-08,batch_03_fix
+3000148,DA35F3A1,Remix,Morteza Pashaei,folkrock,Moscow,14:06:26,Wednesday,2026-04-29,batch_03_fix
+3000149,EB69577B,До утра,Мария Миа,rancheras,Moscow,21:11:08,Monday,2026-04-20,batch_03_fix
+3000150,FD2E5F67,Burning Echo 29,Northern Comets,brazilian,Moscow,09:21:12,Wednesday,2026-04-22,batch_03_fix
+3000151,106E2EC3,Lost Garden 86,Royal Strangers,dance,Moscow,09:54:15,Friday,2026-04-17,batch_03_fix
+3000152,AEC6BC51,Drinkin' At the Crowbar,Bain Wolkind,meditative,Moscow,14:21:37,Monday,2026-04-20,batch_03_fix
+3000153,0580A4D8,Lie to Me,John B,pop,Moscow,08:19:32,Friday,2026-04-10,batch_03_fix
+3000154,DF98C5C3,Hidden Light 58,Silver Strangers,audiobook,Moscow,08:15:14,Monday,2026-04-06,batch_03_fix
+3000155,D71B9572,Ain't She Sweet,Cantovano and His Orchestra,tango,Moscow,21:32:49,Monday,2026-04-06,batch_03_fix
+3000156,FA30D590,За руку держи,Атаманка,urban,Moscow,20:42:25,Monday,2026-04-20,batch_03_fix
+3000157,49BD04B4,3. Sequentia: Lacrimosa,The John Alldis Choir,classical,Saint-Petersburg,08:31:26,Friday,2026-05-01,batch_03_fix
+3000158,C2719F7C,Paper Garden 85,The Comets,post,Moscow,14:46:57,Wednesday,2026-04-22,batch_03_fix
+3000159,6D239CA9,Internationally Known,Supernatural,hiphop,Saint-Petersburg,13:34:47,Friday,2026-04-24,batch_03_fix
+3000160,19D0CC99,Electric City 79,The Hours,türkçe,Moscow,14:40:39,Wednesday,2026-04-22,batch_03_fix
+3000161,499334BD,Little Bit Of Love,Tomero,caucasian,Saint-Petersburg,21:23:32,Wednesday,2026-04-22,batch_03_fix
+3000162,48446768,Feel It All,Tokio Hotel,marschmusik,Moscow,20:09:18,Friday,2026-04-24,batch_03_fix
+3000163,34E75B7E,Машина времени,Эско,eastern,Moscow,20:45:03,Friday,2026-04-10,batch_03_fix
+3000164,02F630C5,Century,LavTooMuch,französisch,Moscow,21:48:43,Wednesday,2026-04-29,batch_03_fix
+3000165,A77F2FEE,Tainted Love,Gloria Jones,pop,Saint-Petersburg,13:51:32,Friday,2026-04-10,batch_03_fix
+3000166,D58EC6E8,Звезда По Имени Солнце,Цой В. & DJ Antonio,christian,Saint-Petersburg,20:14:22,Monday,2026-04-06,batch_03_fix
+3000167,ED399279,Summer Road 10,Little Engines,funk,Moscow,14:46:05,Wednesday,2026-04-08,batch_03_fix
+3000168,6F409673,Ignis,YBTprod.,disco,Moscow,09:26:17,Friday,2026-05-01,batch_03_fix
+3000169,ABBF0CA3,Parasite God,Mortiis,dub,Moscow,09:11:16,Wednesday,2026-04-15,batch_03_fix
+3000170,A91846C9,Working In A Coal Mine,Devo,singer,Moscow,08:32:34,Monday,2026-04-13,batch_03_fix
+3000171,873675C0,Ты мой ты моя,Samoel,ruspop,Moscow,14:10:13,Friday,2026-04-10,batch_03_fix
+3000172,E19966FC,Windmills,Meck,ragga,Saint-Petersburg,08:55:31,Wednesday,2026-04-15,batch_03_fix
+3000173,FF8287BB,In the End,Monsters of Rock,karaoke,Saint-Petersburg,14:27:27,Monday,2026-04-06,batch_03_fix
+3000174,B0C710C9,Hero,RavenEye,rock,Saint-Petersburg,14:21:00,Friday,2026-04-10,batch_03_fix
+3000175,051DFE06,Hoja en Blanco,Monchy & Alexandra,latin,Saint-Petersburg,13:13:44,Monday,2026-04-27,batch_03_fix
+3000176,E17DA784,Whole Lotta Something,Walker Fields,uzbek,Moscow,21:33:38,Friday,2026-04-24,batch_03_fix
+3000177,0C885AB0,Ласточки,Леонид Фёдоров,französisch,Saint-Petersburg,14:07:00,Friday,2026-04-24,batch_03_fix
+3000178,89899B11,Four Sticks,Ameritz Top Tributes,hard'n'heavy,Saint-Petersburg,20:27:13,Monday,2026-04-06,batch_03_fix
+3000179,D0CBED86,Passing Time,Guggenz,conjazz,Moscow,21:35:38,Friday,2026-05-01,batch_03_fix
+3000180,1187C7E4,Time Is Moving,Deep Dark,chanson,Moscow,14:50:00,Friday,2026-04-10,batch_03_fix
+3000181,87CE023A,Guitar Hero,Whiskey Train,german,Saint-Petersburg,09:40:28,Wednesday,2026-04-08,batch_03_fix
+3000182,0F91D17D,Зимняя песня,SHOO,flamenco,Moscow,13:41:44,Monday,2026-04-13,batch_03_fix
+3000183,B8144179,Echoes of the Sidhe,Waylander,ambient,Saint-Petersburg,08:02:55,Monday,2026-04-20,batch_03_fix
+3000184,27F90F0E,Modern Man,Ivan & Alyosha,indie,Saint-Petersburg,13:32:47,Friday,2026-04-10,batch_03_fix
+3000185,1DE63EB4,Pictures,Santoz,nu,Moscow,13:03:45,Monday,2026-04-20,batch_03_fix
+3000186,D9A25EF6,Убивать звёзды,The Starkillers,european,Moscow,21:06:24,Friday,2026-04-10,batch_03_fix
+3000187,D6A03F1E,Moonlight Dancer,Mary PopKids,ruspop,Moscow,08:54:20,Monday,2026-04-27,batch_03_fix
+3000188,E8DB56E5,Darth Vader - Imperial March,Dream Soundtracks,miscellaneous,Saint-Petersburg,21:54:10,Monday,2026-04-06,batch_03_fix
+3000189,4DF4EAC9,OMG,Tom Budin,dance,Moscow,14:46:27,Monday,2026-04-06,batch_03_fix
+3000190,56B1FC81,Burning Shadows 93,Northern Hours,progmetal,Moscow,08:50:50,Friday,2026-04-17,batch_03_fix
+3000191,D8A792F4,UNDO -8years later-,COOL JOKE,gitarre,Moscow,08:08:52,Monday,2026-04-27,batch_03_fix
+3000192,A2484541,Ctrl-Alt-Delete,Staisha,türk,Moscow,08:28:27,Monday,2026-04-06,batch_03_fix
+3000193,A2839B2F,Jätkän lauantai,Tapio Rautavaara,idm,Saint-Petersburg,14:50:59,Monday,2026-04-20,batch_03_fix
+3000194,4F9DF57D,Hidden Light 8,Black Giants,oceania,Moscow,20:27:51,Monday,2026-04-20,batch_03_fix
+3000195,B97FB140,Neon Night 49,Northern Comets,modern,Moscow,08:23:28,Friday,2026-05-01,batch_03_fix
+3000196,977885E2,Last River 77,Northern Hours,dance,Saint-Petersburg,21:19:28,Monday,2026-04-13,batch_03_fix
+3000197,0F65A187,Rakasta vielä kun voit,Elias Kaskinen & Päivän Sankarit,easy,Moscow,20:49:11,Wednesday,2026-04-29,batch_03_fix
+3000198,3531F726,Gone But Not Forgotten,Rick Wakeman,pop,Saint-Petersburg,20:04:04,Monday,2026-04-06,batch_03_fix
+3000199,C7B283F7,Osta myy vaihda,Opaali,documentary,Moscow,21:58:51,Monday,2026-04-27,batch_03_fix
+3000200,CD88CF73,Snaana Mantra,Rekha Bharadwaj,progressive,Moscow,09:55:07,Monday,2026-04-06,batch_03_fix
+3000201,C39C87DE,Among the Rectangles,Cabin,muslim,Moscow,08:34:03,Monday,2026-04-13,batch_03_fix
+3000202,AF2CEA77,BO$$,Fifth Harmony,industrial,Saint-Petersburg,09:37:24,Friday,2026-04-10,batch_03_fix
+3000203,E4CED4CD,Wild Night 46,Black Sailors,rusrap,Saint-Petersburg,20:19:07,Monday,2026-04-06,batch_03_fix
+3000204,4DAF3DF5,Кануло в лету,Gaina,hard'n'heavy,Saint-Petersburg,08:31:16,Friday,2026-04-24,batch_03_fix
+3000205,373793C0,Velvet Garden 2,Silver Foxes,downtempo,Saint-Petersburg,20:19:16,Friday,2026-04-10,batch_03_fix
+3000206,B762A268,Flame Game,Arcadia,jpop,Saint-Petersburg,09:16:29,Monday,2026-04-27,batch_03_fix
+3000207,898625B6,Искра,temahaz,piano,Moscow,20:13:35,Monday,2026-04-06,batch_03_fix
+3000208,57941A09,Сплин,Грезы Пафнутия,türkçe,Moscow,14:23:51,Wednesday,2026-04-08,batch_03_fix
+3000209,B7540758,Whispers,The Mayan Factor,rock,Saint-Petersburg,09:54:21,Friday,2026-04-17,batch_03_fix
+3000210,F5210F41,Pretty Sorry,Saence,self,Moscow,08:35:18,Wednesday,2026-04-08,batch_03_fix
+3000211,1822A399,White Room (as made famous by Cream),Classic Rock Heroes,eurofolk,Moscow,09:55:21,Monday,2026-04-20,batch_03_fix
+3000212,E07C6174,Plant Cell Perceptions,Elve,electronic,Saint-Petersburg,14:40:50,Monday,2026-04-20,batch_03_fix
+3000213,5FA71D1B,Adored And Explored,Marc Almond,fitness,Moscow,20:23:04,Wednesday,2026-04-29,batch_03_fix
+3000214,7AA4AB7D,Outcast,Fool,cantautori,Moscow,14:00:36,Friday,2026-05-01,batch_03_fix
+3000215,70FC3336,Before Long,Jeff Gutt,thrash,Moscow,09:28:18,Friday,2026-04-24,batch_03_fix
+3000216,34E9EE56,Came to Annihilate,Hollywood Burns,conjazz,Saint-Petersburg,13:55:07,Monday,2026-04-27,batch_03_fix
+3000217,6C356D87,Worlds Apart,Emil Bulls,rock,Saint-Petersburg,13:25:54,Friday,2026-04-24,batch_03_fix
+3000218,0E733894,Un-Break My Heart,Tommy Blaize,vocal,Moscow,14:06:33,Wednesday,2026-04-22,batch_03_fix
+3000219,9F4A1FCD,When My Baby Smiles at Me I Go to Rehab,Frenzal Rhomb,eastern,Moscow,14:23:21,Friday,2026-04-17,batch_03_fix
+3000220,B6467442,Les yeux dans les yeux,Ysa Ferrer,newage,Moscow,09:57:38,Wednesday,2026-04-29,batch_03_fix
+3000221,3D358025,Peace,Agnostic Front,bigroom,Saint-Petersburg,13:31:25,Monday,2026-04-13,batch_03_fix
+3000222,7279E733,Sonnentanz,Klangkarussell,dance,Saint-Petersburg,09:47:27,Monday,2026-04-13,batch_03_fix
+3000223,FB7CF85C,Reverse,Nebelhexe,bigroom,Saint-Petersburg,09:15:56,Friday,2026-04-10,batch_03_fix
+3000224,4AA5A7CF,Dancing in the Moonlight,Toploader,pop,Saint-Petersburg,08:26:34,Friday,2026-04-10,batch_03_fix
+3000225,54FAE2D7,I Love It,Cover Guru,pop,Moscow,08:48:06,Wednesday,2026-04-08,batch_03_fix
+3000226,20860900,Intro - Anastasia,Dj Toxic,holiday,Saint-Petersburg,08:22:38,Wednesday,2026-04-08,batch_03_fix
+3000227,CBB1B9B0,Billie Jean,Mystica,soul,Saint-Petersburg,08:17:27,Monday,2026-04-13,batch_03_fix
+3000228,C35942D3,Overnight,Yard Damn,gospel,Saint-Petersburg,09:40:17,Monday,2026-04-27,batch_03_fix
+3000229,E1A33136,Be There,Pony Rush,französisch,Saint-Petersburg,09:42:52,Friday,2026-04-10,batch_03_fix
+3000230,0F31CD97,Liquid Diamonds,Tori Amos,latin,Moscow,21:46:44,Friday,2026-05-01,batch_03_fix
+3000231,A1143B26,Let's Roll,Vice Verset,electropop,Moscow,13:08:49,Monday,2026-04-13,batch_03_fix
+3000232,61FE0BF2,Last Story 37,Black Hours,rnb,Saint-Petersburg,21:39:07,Monday,2026-04-06,batch_03_fix
+3000233,DCED5C34,Sunbird,Michael Holborn,dancehall,Moscow,21:30:38,Wednesday,2026-04-22,batch_03_fix
+3000234,0EC68914,Verjvirta,Verjnuarmu,estrada,Moscow,13:57:51,Wednesday,2026-04-29,batch_03_fix
+3000235,564D4534,Blue (Da Ba Dee),Blue Im,stonerrock,Saint-Petersburg,21:31:38,Friday,2026-04-24,batch_03_fix
+3000236,DD676917,Clean Getaway,Simon Viklund,reggae,Moscow,14:45:41,Monday,2026-04-13,batch_03_fix
+3000237,D00FD25A,After Her Call,Vinc2,chamber,Moscow,08:45:48,Friday,2026-04-10,batch_03_fix
+3000238,D5CB23BA,Невеста,Julia Voice,canzone,Moscow,08:20:23,Wednesday,2026-04-08,batch_03_fix
+3000239,FC71F19F,Evoke,After Forever,lounge,Saint-Petersburg,08:00:53,Monday,2026-04-06,batch_03_fix
+3000240,7242DEED,Love Train,Rock Ballads,spiritual,Moscow,20:23:16,Monday,2026-04-13,batch_03_fix
+3000241,73E10B80,Много не мало,Макпал,black,Moscow,20:47:52,Monday,2026-04-13,batch_03_fix
+3000242,E5379F5A,Старая школа,Лев Валерьяныч,schlager,Moscow,20:07:09,Friday,2026-04-17,batch_03_fix
+3000243,F98BD038,God's Reply to Job,Frank London,spiritual,Saint-Petersburg,08:19:45,Friday,2026-04-24,batch_03_fix
+3000244,2A8B35B2,Follows,Tigers Jaw,alternative,Moscow,09:31:52,Monday,2026-04-27,batch_03_fix
+3000245,03E7DAED,No Escuro,Marina Lima,dark,Saint-Petersburg,20:16:21,Monday,2026-04-20,batch_03_fix
+3000246,0FCA0693,Let It Snow!,Jazzpunk,dance,Moscow,14:03:30,Wednesday,2026-04-15,batch_03_fix
+3000247,31BEDCA9,Pretty Pimpin,Kurt Vile,emo,Moscow,08:31:51,Monday,2026-04-06,batch_03_fix
+3000248,D1044548,Broken Echo 84,Young Engines,rnb,Saint-Petersburg,20:03:58,Wednesday,2026-04-15,batch_03_fix
+3000249,983CB455,Identity Politics,Superstring and the Cosmic Vibrations,romance,Moscow,08:31:08,Monday,2026-04-27,batch_03_fix
+3000250,876AF4C2,Let's Do the Sh..!,Whitemaxx,power,Moscow,14:00:51,Wednesday,2026-04-08,batch_03_fix
+3000251,82F21B3A,Inner Silence is Healing: Thunder Storms Rain Showers & Himalayan Singing Bowls (Quieting the Mind),Anahama: Sounds for Meditating Mind Body Spirit Inner Peace Deep Breathing,electropop,Saint-Petersburg,20:07:03,Wednesday,2026-04-29,batch_03_fix
+3000252,A2554770,Part One,Wojnar,grime,Moscow,09:11:38,Wednesday,2026-04-08,batch_03_fix
+3000253,2FB81BB5,Boulevard,Hubert Daviz,worldbeat,Moscow,21:56:55,Friday,2026-05-01,batch_03_fix
+3000254,B07B7692,Deep Dark Valley,Jon Bryant,opera,Moscow,09:57:14,Monday,2026-04-13,batch_03_fix
+3000255,03DAD145,Lay Me Down,Pixie Lott,holiday,Moscow,13:01:19,Friday,2026-05-01,batch_03_fix
+3000256,F9BDC28B,Tag'r Teli,Dau Cefn,electronic,Moscow,14:21:46,Wednesday,2026-04-22,batch_03_fix
+3000257,F48AF185,Hands On Me,Burns,flamenco,Saint-Petersburg,09:42:51,Wednesday,2026-04-08,batch_03_fix
+3000258,3DF5B98F,Roadrunner,U.K.,electronic,Saint-Petersburg,08:28:52,Friday,2026-05-01,batch_03_fix
+3000259,EC71BB9E,How Do I Know,Here We Go Magic,bluegrass,Moscow,09:14:11,Monday,2026-04-06,batch_03_fix
+3000260,4FBF40E3,Ibex,Dirtwire,trance,Moscow,13:52:59,Wednesday,2026-04-08,batch_03_fix
+3000261,684EF0FC,Shabby Clothes Shabby Moods,The Cavestompers!,alternative,Moscow,08:01:44,Friday,2026-05-01,batch_03_fix
+3000262,D3FAD30B,Canon in D (Piano Variations),Kristi Kruse,folk,Saint-Petersburg,08:09:47,Friday,2026-04-17,batch_03_fix
+3000263,134C373A,My Feeling,Junior Jack,triphop,Saint-Petersburg,08:18:23,Friday,2026-05-01,batch_03_fix
+3000264,783B4F1F,In the Wee Small Hours of the Morning,Denis Solee,malaysian,Moscow,20:22:58,Wednesday,2026-04-22,batch_03_fix
+3000265,9D1517FD,Never Going Back,United Pursuit,dark,Moscow,13:56:24,Monday,2026-04-06,batch_03_fix
+3000266,A63752A2,It's Good (Fun) To Be Jewish and I Like It! (Reprise),Paul Zim,spiritual,Moscow,20:59:41,Monday,2026-04-20,batch_03_fix
+3000267,8505C929,Pigling Bland,Soft Machine,pop,Saint-Petersburg,13:42:20,Monday,2026-04-13,batch_03_fix
+3000268,8505C929,Leave the Door Wide Open,Black English,türk,Moscow,14:46:01,Monday,2026-04-06,batch_03_fix
+3000269,0E46D9C5,Apologize,Stefano Como,miscellaneous,Saint-Petersburg,14:45:00,Monday,2026-04-06,batch_03_fix
+3000270,110E101C,Walk Around,Mississippi Singers,rnb,Saint-Petersburg,14:31:57,Friday,2026-04-24,batch_03_fix
+3000271,6ED50761,Era Borealis,Mantar,local,Moscow,13:19:22,Monday,2026-04-20,batch_03_fix
+3000272,EED05948,Шукала,Olya Gram,postrock,Moscow,21:15:31,Wednesday,2026-04-22,batch_03_fix
+3000273,567E7E98,Lick,Joi,pop,Moscow,13:06:29,Wednesday,2026-04-22,batch_03_fix
+3000274,340ECFC2,J’me bats pour toi,Keen' V,samba,Moscow,09:30:38,Friday,2026-04-24,batch_03_fix
+3000275,E8339398,La serva padrona Act I Scene 7: Lo conosco a quegl’ occhietti,Renata Scotto,cantautori,Moscow,20:34:32,Friday,2026-04-10,batch_03_fix
+3000276,E7F64C54,Будь собой,Redbearry,rhythm,Saint-Petersburg,21:22:39,Wednesday,2026-04-29,batch_03_fix
+3000277,981C6301,Christmas Song,Doo Wop Acapella Singers,garage,Moscow,08:12:32,Friday,2026-04-24,batch_03_fix
+3000278,178B71D1,Last Fire 4,Little Wolves,videogame,Moscow,14:35:38,Wednesday,2026-04-15,batch_03_fix
+3000279,5B77BA5B,Traveler,Paul Horn,trance,Moscow,21:13:43,Friday,2026-04-24,batch_03_fix
+3000280,A1BD7B91,Evoke,After Forever,epicmetal,Saint-Petersburg,13:22:47,Friday,2026-04-24,batch_03_fix
+3000281,990B7413,Out of the Dark,Falco,pop,Moscow,08:52:02,Friday,2026-04-24,batch_03_fix
+3000282,E96E682D,Молодая поэтесса,Братья Грим,rusrock,Moscow,20:47:08,Wednesday,2026-04-29,batch_03_fix
+3000283,21FC2F62,Сегодня,Добрый Злой,spiritual,Moscow,09:02:44,Monday,2026-04-20,batch_03_fix
+3000284,39989D3C,Panic,Xuman,local,Moscow,14:19:52,Monday,2026-04-27,batch_03_fix
+3000285,F2A3ED9C,Lara,Valentin Hadjadj,soundtrack,Saint-Petersburg,21:19:41,Friday,2026-04-17,batch_03_fix
+3000286,2C71851C,Giati Tharris Me Kefi,Stamatis Kokotas,orchestral,Saint-Petersburg,08:05:19,Friday,2026-04-24,batch_03_fix
+3000287,1CA53B2A,Ice Chain,Young Nudy,rockabilly,Saint-Petersburg,20:21:04,Monday,2026-04-20,batch_03_fix
+3000288,8F57BF0B,Jersey,Mayday Parade,melodic,Saint-Petersburg,09:30:18,Friday,2026-04-10,batch_03_fix
+3000289,1F432784,Winter City 83,Silver Poets,tatar,Moscow,20:59:49,Monday,2026-04-06,batch_03_fix
+3000290,ACD3230F,Don't Forget Me,Mark Lanegan,shanson,Moscow,13:09:10,Monday,2026-04-20,batch_03_fix
+3000291,ACE5B6A4,mygut,Super Flu,sport,Moscow,14:39:58,Wednesday,2026-04-08,batch_03_fix
+3000292,ABF82F9B,Road To Glory,Kokia,experimental,Saint-Petersburg,08:22:49,Monday,2026-04-20,batch_03_fix
+3000293,E75C1AD0,Bells,The Unlikely Candidates,tech,Moscow,21:39:24,Wednesday,2026-04-15,batch_03_fix
+3000294,BD8C9B23,Успeшный молодой чeловeк,Почти счастье,rnb,Moscow,08:48:19,Monday,2026-04-13,batch_03_fix
+3000295,E61602CB,One More Night,End of the World,tatar,Saint-Petersburg,08:37:21,Friday,2026-04-17,batch_03_fix
+3000296,99CFE50B,Suena (Tanguillos),Duquende,latin,Saint-Petersburg,08:55:40,Friday,2026-05-01,batch_03_fix
+3000297,235353A5,Summer Dance 61,The Lights,disco,Moscow,13:20:15,Monday,2026-04-06,batch_03_fix
+3000298,8F91D5FF,Dannaya,Dover,dancepop,Moscow,14:36:36,Monday,2026-04-27,batch_03_fix
+3000299,AC9DD7B6,Я устал,Кобыла и Трупоглазые Жабы Искали Цезию Нашли Поздно Утром Свистящего Хна,local,Moscow,20:47:32,Friday,2026-04-10,batch_03_fix
+3000300,906BA501,Slow Waves 97,Little Hours,indian,Saint-Petersburg,21:23:29,Friday,2026-05-01,batch_03_fix
+3000301,7D351BE7,In Another Life,Natalia Avelon,middle,Moscow,20:04:14,Monday,2026-04-13,batch_03_fix
+3000302,8814D938,Лети со мной,Nuteki,trip,Moscow,20:19:54,Wednesday,2026-04-29,batch_03_fix
+3000303,62853700,Préludes Op. 28: No. 9 in E Major Largo,Mikhail Rudy,ethnic,Moscow,14:31:57,Wednesday,2026-04-29,batch_03_fix
+3000304,7275381C,Trance Romance,Therapy Band,dark,Saint-Petersburg,13:40:32,Monday,2026-04-20,batch_03_fix
+3000305,6BE3E136,Built for Pain,Esterly,rock,Saint-Petersburg,21:12:58,Monday,2026-04-20,batch_03_fix
+3000306,51AC6BA9,The Light Years,Fort Frances,gangsta,Saint-Petersburg,09:00:06,Friday,2026-05-01,batch_03_fix
+3000307,EF880C20,Training,Joseph Trapanese,rockabilly,Moscow,13:17:09,Wednesday,2026-04-29,batch_03_fix
+3000308,2C7D4E25,Ballad Of A Patient Man,Augustines,holiday,Moscow,09:28:43,Wednesday,2026-04-22,batch_03_fix
+3000309,82B24C50,I Wanna Be Owned,Mat Devine,downtempo,Moscow,08:10:25,Monday,2026-04-13,batch_03_fix
+3000310,F5F5944D,Unviled Ghostly Shadows,Darkness Enshroud,metal,Saint-Petersburg,09:21:36,Monday,2026-04-27,batch_03_fix
+3000311,29679D1A,Hosu,Grillabeats,hiphop,Saint-Petersburg,09:13:08,Friday,2026-04-17,batch_03_fix
+3000312,BB8AB181,Mr. Love,Irma,deep,Moscow,09:29:14,Wednesday,2026-04-08,batch_03_fix
+3000313,27F03409,Under Water,Fareoh,electronic,Saint-Petersburg,08:20:17,Friday,2026-04-24,batch_03_fix
+3000314,4EEF8D9D,Want Some,Nitro/Noise,progmetal,Moscow,14:00:23,Friday,2026-04-24,batch_03_fix
+3000315,C7CCD6B1,Greyhound,Calpurnia,progressive,Saint-Petersburg,20:03:08,Friday,2026-04-24,batch_03_fix
+3000316,F11C8723,Vincent Tyler,Nick Hakim,alternative,Moscow,20:39:10,Monday,2026-04-06,batch_03_fix
+3000317,411005A9,Cowboy und Indianer,DJ Sheriff,house,Moscow,08:55:34,Friday,2026-04-24,batch_03_fix
+3000318,115771C3,Gethsemane (I Only Want to Say),Tom Butwin,oceania,Moscow,08:23:25,Monday,2026-04-27,batch_03_fix
+3000319,DE7A1EBC,Krad Eht Ni Legna,Nemesea,fairytail,Moscow,20:16:32,Friday,2026-05-01,batch_03_fix
+3000320,71440F30,Slow Waves 97,Little Hours,rock,Moscow,08:16:17,Monday,2026-04-20,batch_03_fix
+3000321,5CF7CE29,Got To Love,SixDec,thrash,Moscow,13:43:16,Friday,2026-05-01,batch_03_fix
+3000322,8F64A67F,Honeybun,Robert Pattinson,broadway,Moscow,14:02:35,Monday,2026-04-13,batch_03_fix
+3000323,9094FE68,Gigolo,Los Umbrellos,caribbean,Moscow,21:08:04,Friday,2026-04-10,batch_03_fix
+3000324,A9474950,I Saw Mommy Kissing Santa Claus,Jimmy Boyd,numetal,Saint-Petersburg,21:42:10,Monday,2026-04-20,batch_03_fix
+3000325,E94BEA4E,Хочешь,Mikaya,balkan,Moscow,08:20:19,Monday,2026-04-06,batch_03_fix
+3000326,FAC34ACA,Hidden Heart 55,Old Wolves,rock,Saint-Petersburg,21:17:31,Friday,2026-04-10,batch_03_fix
+3000327,AE6CF14F,​​Счастье,Мастодонт / Masta Don’t,hiphop,Moscow,13:02:23,Wednesday,2026-04-22,batch_03_fix
+3000328,3F255282,Diamonds,Noah,türk,Moscow,20:22:38,Monday,2026-04-20,batch_03_fix
+3000329,EA2E91A8,Air,Dada,electronic,Moscow,20:40:08,Friday,2026-04-24,batch_03_fix
+3000330,87D83C76,Montana,Youth Lagoon,action,Moscow,09:31:49,Wednesday,2026-04-15,batch_03_fix
+3000331,4276AE1E,Just Look at This Mess,Punch Brothers,uzbek,Saint-Petersburg,09:16:44,Monday,2026-04-06,batch_03_fix
+3000332,8D42AA18,Too Late,Half Dub Theory,caucasian,Moscow,21:36:43,Monday,2026-04-06,batch_03_fix
+3000333,A41A5B07,End of Days (feat. DJ Weez-L),Low Budget Affiliates,numetal,Moscow,20:47:29,Friday,2026-04-24,batch_03_fix
+3000334,793637C8,Troublemaker (feat. Tumi),Haezer,easy,Moscow,09:59:15,Monday,2026-04-20,batch_03_fix
+3000335,15449F91,Le Désir,Olivier Herbay,caucasian,Moscow,20:57:54,Wednesday,2026-04-15,batch_03_fix
+3000336,48A4C088,Hello,Tim Akers & The Smoking Section,rnb,Saint-Petersburg,08:27:41,Wednesday,2026-04-08,batch_03_fix
+3000337,0FC6EDDC,Legacy,Chris Wilcox,gypsy,Moscow,10:37:57,Wednesday,2026-04-15,batch_03_fix
+3000338,468B364C,Ines de Castro The People,Nikos Xanthoulis,reggae,Moscow,09:34:10,Friday,2026-04-17,batch_03_fix
+3000339,95656979,En plein air Sz.81: V- Poursuite,Michel Beroff,chanson,Moscow,20:18:50,Friday,2026-04-24,batch_03_fix
+3000340,76D3EBB4,Four Seasons in Buenos Aires. Winter,Ara Malikian,dub,Moscow,21:46:29,Friday,2026-04-17,batch_03_fix
+3000341,6E38B4AB,I Сannot Love,River Apple,grime,Moscow,21:43:19,Monday,2026-04-06,batch_03_fix
+3000342,97D129EC,Rondo,Nederlands Blazers Ensemble,classical,Saint-Petersburg,09:46:27,Wednesday,2026-04-08,batch_03_fix
+3000343,40D01F07,Check My Pulse,Ancestors Index,conjazz,Moscow,20:13:54,Friday,2026-04-10,batch_03_fix
+3000344,5220AF33,Buonanotte fiorellino,Francesco De Gregori,french,Moscow,08:19:36,Friday,2026-05-01,batch_03_fix
+3000345,A4983807,Wild River 29,Royal Strangers,ragga,Moscow,14:57:44,Wednesday,2026-04-15,batch_03_fix
+3000346,297DE17D,Cracks Between,Ten Tonnes,rusrap,Moscow,08:55:14,Wednesday,2026-04-22,batch_03_fix
+3000347,022C8FD5,BANG!,Trippie Redd,chill,Saint-Petersburg,20:06:32,Friday,2026-04-24,batch_03_fix
+3000348,FBCBA90F,I Am Your Pain,Vane,metal,Moscow,14:05:31,Friday,2026-04-24,batch_03_fix
+3000349,ECB93D1F,Tri MartoLod,Adoramus,schlager,Moscow,20:37:09,Wednesday,2026-04-15,batch_03_fix
+3000350,9544FD15,Into,In Search For,mood,Moscow,09:00:41,Wednesday,2026-04-22,batch_03_fix
+3000351,142DE9B7,Amphetamine,Thomas P. Heckmann,inspirational,Moscow,21:31:26,Monday,2026-04-06,batch_03_fix
+3000352,AAAC39A3,Always Comes Back,JacobNeverhill,southern,Moscow,20:04:55,Monday,2026-04-06,batch_03_fix
+3000353,81577257,Lost Sky 14,Silver Giants,shanson,Saint-Petersburg,13:24:30,Monday,2026-04-20,batch_03_fix
+3000354,DEB50B34,ET Arabic Rap,Tarek,rap,Saint-Petersburg,09:05:51,Monday,2026-04-13,batch_03_fix
+3000355,00B5E0D6,Wendy,DanOne,latino,Saint-Petersburg,08:38:02,Monday,2026-04-27,batch_03_fix
+3000356,96B95074,Started Out,Georgia,gothic,Saint-Petersburg,21:18:10,Monday,2026-04-20,batch_03_fix
+3000357,4C8008F1,Music at Sunset,Musical Spa,electronic,Moscow,13:24:57,Monday,2026-04-20,batch_03_fix
+3000358,A36F9865,That's My Bestfriend,Darren Isaiah,christmas,Moscow,13:55:46,Monday,2026-04-20,batch_03_fix
+3000359,25863BDD,You And I,Black Ivory,funk,Saint-Petersburg,20:31:31,Friday,2026-05-01,batch_03_fix
+3000360,F4BA42FF,Nasheed Medley,Ahmad Hussain,world,Saint-Petersburg,20:41:26,Wednesday,2026-04-29,batch_03_fix
+3000361,3B650EB4,Silent Sky 16,Silver Strangers,emo,Moscow,13:38:16,Wednesday,2026-04-08,batch_03_fix
+3000362,3AFA0D3C,Sad as a Truck,Mugison,dance,Moscow,20:03:42,Wednesday,2026-04-08,batch_03_fix
+3000363,AA6F15B8,Electric Dance 19,Northern Strangers,post,Saint-Petersburg,09:37:47,Wednesday,2026-04-29,batch_03_fix
+3000364,D4C3BFE1,Pictures Of You,The Last Goodnight,mood,Saint-Petersburg,20:12:58,Monday,2026-04-27,batch_03_fix
+3000365,2253F9BF,Питер,Motivee & Milaxa,world,Saint-Petersburg,09:49:24,Wednesday,2026-04-08,batch_03_fix
+3000366,6A385493,I'm A Man,The Spencer Davis Group,rock,Saint-Petersburg,21:43:05,Monday,2026-04-27,batch_03_fix
+3000367,5CB8A4CA,Try Again,Isolation Ward,old,Moscow,20:23:39,Wednesday,2026-04-08,batch_03_fix
+3000368,FC88FF38,Animal Song,Party Animals,marschmusik,Moscow,09:32:44,Wednesday,2026-04-29,batch_03_fix
+3000369,F7330352,Song: Morey Piya,Jaspinder Narula,holiday,Saint-Petersburg,14:39:12,Wednesday,2026-04-15,batch_03_fix
+3000370,9068F875,On My Own,Sam Tompkins,brazilian,Moscow,09:02:10,Friday,2026-05-01,batch_03_fix
+3000371,ACDF96F3,Futile Tears,Nightrage,children,Moscow,08:51:39,Wednesday,2026-04-08,batch_03_fix
+3000372,F5B8AD44,Children Of The Night,The Heights,pop,Moscow,20:40:30,Friday,2026-04-10,batch_03_fix
+3000373,6833B498,Anything I Do,Cliq,rap,Saint-Petersburg,09:19:03,Friday,2026-04-17,batch_03_fix
+3000374,161450A2,История на тусе,Петя Андеграунд,dance,Saint-Petersburg,09:26:44,Friday,2026-04-24,batch_03_fix
+3000375,03DAD145,I Wanna Dance with Somebody,Ty Herndon,grunge,Moscow,08:40:33,Wednesday,2026-04-29,batch_03_fix
+3000376,5D69BEA2,Тёмная ночь,Баста,hiphop,Moscow,20:45:13,Monday,2026-04-06,batch_03_fix
+3000377,C626DFDA,Siesta,Urban Phunk Society,dance,Moscow,08:56:58,Wednesday,2026-04-22,batch_03_fix
+3000378,32663EA3,Burning Bridges,Ghost Machine,hard'n'heavy,Saint-Petersburg,13:15:45,Friday,2026-04-17,batch_03_fix
+3000379,9B57DFCE,Hidden Echo 95,Young Foxes,postrock,Saint-Petersburg,09:51:01,Monday,2026-04-27,batch_03_fix
+3000380,FF1E4E66,Life Is Beautiful,Sixx: A.M.,hard'n'heavy,Saint-Petersburg,13:20:22,Monday,2026-04-27,batch_03_fix
+3000381,4CE81B52,Lost Dreams 75,Black Comets,soul,Moscow,14:12:18,Wednesday,2026-04-29,batch_03_fix
+3000382,0A94A498,Crash,Hogni,retro,Saint-Petersburg,14:26:54,Friday,2026-04-17,batch_03_fix
+3000383,13EF29F9,To Be Free,Emilíana Torrini,opera,Moscow,13:27:53,Monday,2026-04-06,batch_03_fix
+3000384,CB07362D,Come See Me,The Pretty Things,rnb,Moscow,14:18:32,Monday,2026-04-20,batch_03_fix
+3000385,8D896811,Roswell 47,Hypocrisy,instrumental,Moscow,13:32:07,Friday,2026-04-17,batch_03_fix
+3000386,64F25082,Hope,Sir Felix,electronic,Saint-Petersburg,20:34:27,Wednesday,2026-04-22,batch_03_fix
+3000387,112EACF9,Not Giving Up On Love,Mistic,dnb,Moscow,09:04:50,Monday,2026-04-06,batch_03_fix
+3000388,20518A9E,Boxed In,SubZero,metal,Moscow,21:18:03,Monday,2026-04-20,batch_03_fix
+3000389,A7DA5AFE,Grounded,Matt Chamberlain,rock,Saint-Petersburg,13:05:17,Wednesday,2026-04-15,batch_03_fix
+3000390,B165FAC1,All of Me,Doris Drew,club,Moscow,09:20:49,Monday,2026-04-27,batch_03_fix
+3000391,11E47F25,Foreplay,Jalen Santoy,international,Saint-Petersburg,09:04:04,Friday,2026-04-10,batch_03_fix
+3000392,C981F042,Slow City 80,The Strangers,children,Moscow,09:04:22,Friday,2026-04-17,batch_03_fix
+3000393,498A2B42,Заболела,Opium,latin,Moscow,14:01:59,Monday,2026-04-20,batch_03_fix
+3000394,3A7EA0E1,World's End Dancehall feat. Hatsune Miku,wowaka,comedy,Moscow,14:19:35,Friday,2026-05-01,batch_03_fix
+3000395,103CDAEE,Velvet Horizon 69,Black Wolves,pop,Moscow,08:12:10,Monday,2026-04-27,batch_03_fix
+3000396,D975711C,I See You Shining,Nines,hiphop,Saint-Petersburg,20:40:55,Wednesday,2026-04-22,batch_03_fix
+3000397,CC9F19BB,Trippy Mckenna,Trippy Hippy,chamber,Moscow,20:53:48,Friday,2026-04-10,batch_03_fix
+3000398,99C27F4B,Drive This Truck,Arielle Dombasle,vi,Moscow,21:23:55,Monday,2026-04-27,batch_03_fix
+3000399,3D4399B4,Reality Cuts Me Like a Knife,Faada Freddy,future,Moscow,09:44:32,Friday,2026-04-17,batch_03_fix
+3000400,5D69BEA2,Like Fireflies,Polinski,caucasian,Saint-Petersburg,14:38:49,Friday,2026-05-01,batch_03_fix
+3000401,8CD07620,Neon Road 1,Old Comets,rap,Saint-Petersburg,08:38:17,Friday,2026-05-01,batch_03_fix
+3000402,641E9C67,Cheat Code,Sollar,reggae,Moscow,21:31:26,Friday,2026-04-24,batch_03_fix
+3000403,471AE461,Aint It A Lonely Feeling,Camille Yarbrough,korean,Moscow,14:53:03,Wednesday,2026-04-29,batch_03_fix
+3000404,4EBB729F,День,Kantinent,modern,Moscow,09:38:46,Friday,2026-04-24,batch_03_fix
+3000405,5DA60D86,New Year's Project,Further Seems Forever,avantgarde,Saint-Petersburg,20:11:11,Wednesday,2026-04-15,batch_03_fix
+3000406,30694055,Jockey Full of Bourbon,Joe Bonamassa,ethnic,Moscow,20:15:17,Wednesday,2026-04-15,batch_03_fix
+3000407,B47BBF99,Comadi,Céu,world,Moscow,08:46:34,Monday,2026-04-06,batch_03_fix
+3000408,14FCE0A8,Pièces de Clavessin: Les Cyclopes,Trevor Pinnock,ragga,Moscow,14:21:26,Monday,2026-04-20,batch_03_fix
+3000409,73DB3E51,Trash the Club,DJ Aligator,dance,Moscow,09:13:57,Wednesday,2026-04-22,batch_03_fix
+3000410,011FA7C0,Blood Red Kisses,Heavenly Rain Ministries,swing,Saint-Petersburg,13:21:08,Monday,2026-04-20,batch_03_fix
+3000411,C5A5E493,Gbormittah Warren: Fall,Silence & Air,electronic,Moscow,08:26:52,Friday,2026-05-01,batch_03_fix
+3000412,9CEFD763,Flowery,Versailles,teen,Saint-Petersburg,21:15:13,Wednesday,2026-04-15,batch_03_fix
+3000413,D0C3E85B,Jazz Strings,Lsb,drum,Saint-Petersburg,20:13:28,Friday,2026-04-10,batch_03_fix
+3000414,90A93E08,Aidilfitri Ceria,Masya,malaysian,Moscow,21:09:55,Friday,2026-04-17,batch_03_fix
+3000415,B34AEDE7,Mega Francesita 2017,DJ Kbz,latin,Saint-Petersburg,08:41:09,Wednesday,2026-04-15,batch_03_fix
+3000416,8452B26B,Confidenziale,Mina,oceania,Moscow,21:40:45,Wednesday,2026-04-22,batch_03_fix
+3000417,A3F22AA7,Miss U Less See U More,Faithless,pop,Saint-Petersburg,08:22:05,Monday,2026-04-20,batch_03_fix
+3000418,F4963876,Bible in the Water,Tev'n,lovers,Moscow,21:50:56,Friday,2026-04-17,batch_03_fix
+3000419,B17E12E9,Drifter,George Young,minimal,Moscow,20:53:58,Friday,2026-04-24,batch_03_fix
+3000420,ED12E8E2,Runaway (U & I) [Made Popular By Galantis],Party Tyme Karaoke,modern,Moscow,13:37:04,Monday,2026-04-20,batch_03_fix
+3000421,F4B18E23,Lost Heart 22,Little Foxes,rockalternative,Moscow,09:29:25,Wednesday,2026-04-29,batch_03_fix
+3000422,D4AA74AD,Donde Estara,Antony Santos,jewish,Moscow,20:16:14,Wednesday,2026-04-22,batch_03_fix
+3000423,404C181C,Cotton Tail,Duke Ellington And His Orchestra,conjazz,Saint-Petersburg,21:57:45,Wednesday,2026-04-29,batch_03_fix
+3000424,E6C1DEF9,Happy Birthday,Original Perdido Jazz Band,marschmusik,Moscow,08:43:05,Wednesday,2026-04-29,batch_03_fix
+3000425,EA00D97D,Letters From The Sky,Civil Twilight,european,Saint-Petersburg,13:55:18,Monday,2026-04-20,batch_03_fix
+3000426,ABDD6D5D,Mon étoile,LiL Brice feat. Nady,rhythm,Saint-Petersburg,20:31:56,Monday,2026-04-06,batch_03_fix
+3000427,A204F452,Here In Spirit,Jim James,gitarre,Moscow,14:05:50,Wednesday,2026-04-08,batch_03_fix
+3000428,BE2CEAE9,Memories Remix,Vibe Tribe,experimental,Moscow,14:34:07,Monday,2026-04-13,batch_03_fix
+3000429,B5E02737,This Elephant's Gerald (Song Only),JumpinJazz Kids,children,Saint-Petersburg,14:33:08,Wednesday,2026-04-29,batch_03_fix
+3000430,EBB23013,Inside Your Harmony,Alim Zairov,death,Moscow,09:38:15,Monday,2026-04-13,batch_03_fix
+3000431,1C5C817A,The Kraft,Ottokraft,electronic,Saint-Petersburg,13:32:39,Wednesday,2026-04-08,batch_03_fix
+3000432,A451294D,Держи меня крепче,Ольга Романовская,easy,Moscow,08:19:55,Friday,2026-04-10,batch_03_fix
+3000433,BA4DFDC8,In the Future,Architecture In Helsinki,rhythm,Saint-Petersburg,21:44:01,Monday,2026-04-20,batch_03_fix
+3000434,1AC93D77,Paper Road 87,Black Comets,dance,Saint-Petersburg,20:32:41,Wednesday,2026-04-22,batch_03_fix
+3000435,00E3D21F,White Reminiscence,AUN J - Classic Orchestra,swing,Moscow,08:15:34,Monday,2026-04-27,batch_03_fix
+3000436,C1FFFDE4,Lost Waves 64,Old Strangers,karaoke,Saint-Petersburg,13:38:53,Monday,2026-04-20,batch_03_fix
+3000437,9354F9A8,Страшные истории. Кукушка,Arzamas,jazz,Moscow,20:28:18,Wednesday,2026-04-29,batch_03_fix
+3000438,B90DFB8B,Oblivion,Enea Leone & Roberto Bongianino,world,Saint-Petersburg,13:37:29,Wednesday,2026-04-22,batch_03_fix
+3000439,C40D44D3,Не уснуть,Mad June,ruspop,Saint-Petersburg,20:30:37,Wednesday,2026-04-08,batch_03_fix
+3000440,60DA50FD,Loka Samasta,Chitra Sukhu,fairytail,Moscow,20:10:15,Monday,2026-04-27,batch_03_fix
+3000441,6CFE80F3,Il cielo non mi basta,Lodovica Comello,jewish,Moscow,14:11:22,Monday,2026-04-20,batch_03_fix
+3000442,4E14029B,Танго,Враги,hiphop,Moscow,09:31:54,Monday,2026-04-06,batch_03_fix
+3000443,F314B0F2,Dangerproof,Sexy Suicide,bluegrass,Moscow,21:45:49,Friday,2026-04-10,batch_03_fix
+3000444,916C2B8B,Tamam Tamam,Kafa Pilot,swing,Moscow,20:05:40,Monday,2026-04-06,batch_03_fix
+3000445,5C4D4D12,Lost With You,Mounika.,hiphop,Saint-Petersburg,20:17:44,Friday,2026-05-01,batch_03_fix
+3000446,864A7EA6,Last Dreams 72,Young Comets,jewish,Saint-Petersburg,13:19:02,Monday,2026-04-20,batch_03_fix
+3000447,F6B828C2,Нью-йорк,Radoslava boguslavkaya,electronic,Saint-Petersburg,20:28:56,Friday,2026-04-24,batch_03_fix
+3000448,9E4D931B,Магеллан,Олег Медведев,skarock,Saint-Petersburg,09:18:25,Wednesday,2026-04-22,batch_03_fix
+3000449,F646D6DE,Manzanilla,Vibrasphere,newage,Saint-Petersburg,08:54:47,Monday,2026-04-27,batch_03_fix
+3000450,5C406475,Don't Give up on Me,Johnny good,dance,Saint-Petersburg,10:35:43,Friday,2026-05-01,batch_03_fix
+3000451,956E626C,Samba de Fora,Anna Toledo,variété,Moscow,09:41:04,Monday,2026-04-27,batch_03_fix
+3000452,E9EB743C,Show Me Love,Michael Mind,opera,Moscow,08:30:13,Monday,2026-04-13,batch_03_fix
+3000453,F61701E9,a blooming bloodfruit in a hoodie,Ambrose Akinmusire,garage,Moscow,09:59:30,Monday,2026-04-27,batch_03_fix
+3000454,4D74B1A3,Звезда,Александр Невский,metal,Saint-Petersburg,09:58:18,Friday,2026-04-24,batch_03_fix
+3000455,15A3A57A,Danza Nova,Wolgemut,neoklassik,Moscow,20:45:35,Friday,2026-04-10,batch_03_fix
+3000456,7855C7AC,Responsorium - Terribilis Est Lous Iste,Vox Nostra,rock,Moscow,08:18:01,Wednesday,2026-04-15,batch_03_fix
+3000457,189AD00F,Jig for Jessica,Mr. Mike,jazz,Saint-Petersburg,08:57:57,Friday,2026-04-10,batch_03_fix
+3000458,D33F06CC,Lost Dreams 75,Black Comets,dance,Saint-Petersburg,21:36:55,Wednesday,2026-04-22,batch_03_fix
+3000459,E20ADA4A,Cruel Summer,Dmitry Ko,anime,Moscow,13:05:58,Monday,2026-04-20,batch_03_fix
+3000460,CADC09ED,Lord Of The Dance,Ronan Hardiman,urban,Moscow,21:21:02,Monday,2026-04-20,batch_03_fix
+3000461,E9BC9393,Make A Move On Me,Party All Night,electronic,Saint-Petersburg,08:12:33,Monday,2026-04-27,batch_03_fix
+3000462,94D3DB6F,Together,Robbie Smith,worldbeat,Moscow,20:15:40,Monday,2026-04-20,batch_03_fix
+3000463,66347175,Electric Echo 3,The Sailors,tech,Moscow,08:09:01,Monday,2026-04-27,batch_03_fix
+3000464,52767C5A,D'ici et d'ailleurs,Trio Soulayrès,russian,Saint-Petersburg,20:19:12,Wednesday,2026-04-22,batch_03_fix
+3000465,B26A941C,Adevaratele Probleme,F.Charm,synthpop,Moscow,09:52:23,Friday,2026-04-17,batch_03_fix
+3000466,B97F8571,Logic Fitness,Bjorn Brooijmans,local,Moscow,09:43:32,Friday,2026-04-24,batch_03_fix
+3000467,22AE9614,Love You More,Ben Esser,electronic,Saint-Petersburg,08:16:48,Friday,2026-04-17,batch_03_fix
+3000468,5B383203,Neon Night 85,The Comets,psychedelic,Saint-Petersburg,21:21:02,Monday,2026-04-20,batch_03_fix
+3000469,75488793,A Dream Within a Dream,Alex Zakharov & Maxim Kashtanov feat. Konstantin Kadyrov,metal,Moscow,13:30:46,Wednesday,2026-04-15,batch_03_fix
+3000470,2F02361E,Midnight Garden 29,Silver Comets,rusrock,Moscow,14:46:19,Friday,2026-05-01,batch_03_fix
+3000471,6B16FF55,No Plans,AJ Mitchell,gypsy,Saint-Petersburg,09:57:29,Friday,2026-05-01,batch_03_fix
+3000472,DEEE5520,Burning Waves 29,Young Lights,modern,Moscow,21:00:57,Monday,2026-04-13,batch_03_fix
+3000473,E9410C8B,Twillight Time,The Platterss,reggae,Moscow,14:31:01,Wednesday,2026-04-29,batch_03_fix
+3000474,38340577,Last Sun,Fjordne,numetal,Saint-Petersburg,21:27:33,Friday,2026-05-01,batch_03_fix
+3000475,F9BDC28B,Gagner,The Dazzlings,children,Moscow,21:25:05,Friday,2026-05-01,batch_03_fix
+3000476,EADA2097,Outrolude,Chico Taylor,estrada,Moscow,13:16:36,Friday,2026-04-17,batch_03_fix
+3000477,CBE5901E,Night Trek,Wax Stag,muslim,Moscow,08:30:01,Wednesday,2026-04-08,batch_03_fix
+3000478,5821D23A,Harmonic Waves,E-Mantra,electronic,Moscow,13:53:38,Friday,2026-05-01,batch_03_fix
+3000479,F82D5BC6,Where You Gonna Go?,Paul White,dance,Moscow,13:28:54,Monday,2026-04-20,batch_03_fix
+3000480,297DE17D,My Own Way,Queen,oceania,Moscow,14:36:00,Friday,2026-05-01,batch_03_fix
+3000481,2117602E,Kuljen Taas Kotiin Päin,Agents & Jorma Kääriäinen,pop,Moscow,20:20:55,Friday,2026-04-17,batch_03_fix
+3000482,1937E0D1,Outrage,The Interrupters,schlager,Moscow,08:52:36,Friday,2026-04-10,batch_03_fix
+3000483,0DEB5E1D,Toucan Surf,Jaws,rock,Saint-Petersburg,13:29:45,Monday,2026-04-06,batch_03_fix
+3000484,787967FE,Arctic,J. Hoard,pop,Saint-Petersburg,09:32:07,Wednesday,2026-04-15,batch_03_fix
+3000485,900F07F9,Royal Flush,KReal & Dima Graff,avantgarde,Saint-Petersburg,13:06:14,Wednesday,2026-04-15,batch_03_fix
+3000486,C51DD5C4,Never Let You Go,Sem Vox,techno,Moscow,20:12:09,Friday,2026-04-17,batch_03_fix
+3000487,36F50E3D,Tarantella,Bell'Aria,pop,Moscow,14:13:26,Friday,2026-04-17,batch_03_fix
+3000488,8C04F172,I Wanna Be Myself,Don Laka,gothic,Moscow,13:52:12,Friday,2026-04-17,batch_03_fix
+3000489,A52642E1,Primadonna Girl (Yeah),Primadonna Girl,dance,Saint-Petersburg,09:12:35,Monday,2026-04-27,batch_03_fix
+3000490,CB2A0194,Московский рейвер,KAHM feat. Wpcwe & Mernyasha,electronic,Saint-Petersburg,20:44:28,Wednesday,2026-04-22,batch_03_fix
+3000491,6F42CFF7,The Dawn of a Dead Day,Necro,hiphop,Saint-Petersburg,08:15:32,Monday,2026-04-20,batch_03_fix
+3000492,F1C5F418,Catch Me If You Can,Sister Sparrow & The Dirty Birds,rock,Saint-Petersburg,13:08:56,Wednesday,2026-04-08,batch_03_fix
+3000493,3190AD0B,Svemu Dođe Kraj,Generacija 5,cantautori,Moscow,13:25:38,Monday,2026-04-06,batch_03_fix
+3000494,CD18D970,Dirty Little Secret,Acres,rock,Saint-Petersburg,21:24:10,Monday,2026-04-13,batch_03_fix
+3000495,5E55DAC1,First Contact,Galactic Warriors,electronic,Saint-Petersburg,21:49:11,Friday,2026-04-24,batch_03_fix
+3000496,03E7DAED,Going Up Yonder,Bridget Blucher,variété,Saint-Petersburg,21:46:37,Friday,2026-05-01,batch_03_fix
+3000497,76297B26,Beautiful Silence,Yohanna,rap,Moscow,09:45:43,Monday,2026-04-20,batch_03_fix
+3000498,855E365C,So What,Bronze Honey,techno,Moscow,20:36:50,Wednesday,2026-04-22,batch_03_fix
+3000499,A1261D26,Love Runs Out,Love Runs Out,hard'n'heavy,Moscow,21:32:40,Friday,2026-04-24,batch_03_fix
+3000500,A566088F,Да да,Кариф,electronic,Moscow,08:47:19,Wednesday,2026-04-22,batch_03_fix
+3000501,F5AF5195,Roses (Intro),Audrey Rose,urban,Moscow,10:52:42,Wednesday,2026-04-08,batch_03_fix
+3000502,BD1CE7A1,Perte de temps,KoperniK,rusrock,Moscow,09:17:16,Monday,2026-04-13,batch_03_fix
+3000503,EB071633,Херувимская песнь,Мужской хор «Оптина Пустынь»,christian,Moscow,21:58:38,Monday,2026-04-20,batch_03_fix
+3000504,5705DC0E,Girls just want to have fun,Brothers project,death,Saint-Petersburg,13:10:15,Wednesday,2026-04-08,batch_03_fix
+3000505,D7660265,Miracles,Oslo 2016,choral,Moscow,09:37:26,Monday,2026-04-06,batch_03_fix
+3000506,7E2F4486,Slow Horizon 26,Old Giants,nu,Saint-Petersburg,20:07:27,Wednesday,2026-04-08,batch_03_fix
+3000507,EF0C03F6,Fine Day,Dallas Superstars,k-pop,Moscow,13:19:22,Friday,2026-04-17,batch_03_fix
+3000508,ACABF681,I Like Me Better,Lauv,easy,Moscow,20:27:00,Wednesday,2026-04-29,batch_03_fix
+3000509,A50F53E8,Aspersions,Killing the Messenger,future,Moscow,21:58:05,Monday,2026-04-20,batch_03_fix
+3000510,65EAD8C8,Uber,LiTek,dance,Saint-Petersburg,13:32:18,Wednesday,2026-04-15,batch_03_fix
+3000511,6B34D790,Crimson Shadows 98,The Sailors,arabesk,Moscow,13:38:29,Wednesday,2026-04-29,batch_03_fix
+3000512,5DD2783A,Christmas Cactus,Katey Laurel,sertanejo,Saint-Petersburg,21:42:06,Friday,2026-05-01,batch_03_fix
+3000513,E7BB7B23,Lucky Lucky Lucky Me,Evelyn Knight,sport,Saint-Petersburg,13:34:02,Monday,2026-04-13,batch_03_fix
+3000514,A0B8B604,Aloha E Komo Mai (Lilo & Stitch The Series),The Ohana Brothers,pop,Moscow,08:13:55,Wednesday,2026-04-22,batch_03_fix
+3000515,FF3FD2BD,We Some Playerz,24skorpionz Featuring Chamillionaire,broadway,Moscow,14:47:01,Friday,2026-04-10,batch_03_fix
+3000516,7E4BC588,Bananza (Belly Dancer),Akon,gospel,Moscow,21:02:52,Monday,2026-04-27,batch_03_fix
+3000517,58423CFA,Улетаем,Kate Melody,dance,Saint-Petersburg,09:07:21,Wednesday,2026-04-29,batch_03_fix
+3000518,8CD53E5F,Paper Garden 82,The Sailors,industrial,Saint-Petersburg,08:56:14,Wednesday,2026-04-15,batch_03_fix
+3000519,47A837A4,Don't Give up on Me,Johnny good,old,Saint-Petersburg,14:46:51,Monday,2026-04-20,batch_03_fix
+3000520,11E82607,The Great Deceiver,Malefice,extrememetal,Saint-Petersburg,09:19:08,Wednesday,2026-04-22,batch_03_fix
+3000521,FEA36F5F,Suite bergamasque L. 75: No. 3 Clair de lune,Théodore Paraskivesco,sport,Moscow,08:55:42,Monday,2026-04-13,batch_03_fix
+3000522,D69F0690,Later,Balthazar,indie,Moscow,20:06:58,Monday,2026-04-13,batch_03_fix
+3000523,E124E190,Mojito,Nauts,soundtrack,Saint-Petersburg,14:16:23,Friday,2026-04-17,batch_03_fix
+3000524,87840DCB,Blue Season 60,Old Wolves,mood,Moscow,09:49:28,Wednesday,2026-04-29,batch_03_fix
+3000525,3FF7D2B6,Paper Night 36,Little Giants,gothic,Moscow,21:57:03,Wednesday,2026-04-29,batch_03_fix
+3000526,6C2DFDDE,Would I Lie To You?,Charles & Eddie,skarock,Saint-Petersburg,20:10:50,Wednesday,2026-04-29,batch_03_fix
+3000527,E458AB9B,Why Don't You Do Right?,Boilermaker Jazz Band,rock,Moscow,09:55:54,Wednesday,2026-04-15,batch_03_fix
+3000528,2A002799,Crystal Train 76,Little Wolves,anime,Saint-Petersburg,13:03:32,Monday,2026-04-20,batch_03_fix
+3000529,CFE5ED78,Beneath the Vaulted Sky (feat. Proofsound),Rumble Head,soundtrack,Saint-Petersburg,20:12:21,Friday,2026-04-10,batch_03_fix
+3000530,DCC05BEC,ASAP,Gia Koka,thrash,Saint-Petersburg,21:57:02,Friday,2026-04-17,batch_03_fix
+3000531,66734DD8,Diamond In The Rough,Syl Johnson,choral,Moscow,21:05:39,Friday,2026-05-01,batch_03_fix
+3000532,57690CB1,King,Eluveitie,conjazz,Moscow,20:31:15,Monday,2026-04-06,batch_03_fix
+3000533,EA41514B,Silent Road 5,Black Lights,choral,Moscow,08:29:07,Monday,2026-04-13,batch_03_fix
+3000534,E54B1A8A,Hidden Dreams 44,Royal Giants,metal,Moscow,09:13:58,Monday,2026-04-20,batch_03_fix
+3000535,0A86ACB3,Пока я сплю,Cheba,jpop,Saint-Petersburg,13:40:30,Monday,2026-04-27,batch_03_fix
+3000536,50AD94C7,Tra le tue mani,Modà,pop,Saint-Petersburg,14:13:04,Wednesday,2026-04-29,batch_03_fix
+3000537,7E659D53,A Day Closer To Heaven,Assaf,synthpop,Moscow,21:49:04,Friday,2026-04-10,batch_03_fix
+3000538,C1A8D881,Nos Rêves,L'Amour Plus Fort Que La Mort,local,Moscow,08:37:47,Friday,2026-04-17,batch_03_fix
+3000539,615CDC62,Rescue Me,Elise LeGrow,eurofolk,Saint-Petersburg,20:13:48,Friday,2026-04-24,batch_03_fix
+3000540,6540725D,Big Girls Don't Cry / Sherry / Ruby Baby / Little Diane / Runaround Sue / The Wanderer / Hey Baby / Sheila / Breaking up Is Hard to Do / I've Told Every Little Star,Keefy,rock,Saint-Petersburg,09:57:15,Monday,2026-04-27,batch_03_fix
+3000541,D414B27B,I'm In Love With The CoCo,The Jingler,rap,Moscow,08:59:05,Wednesday,2026-04-08,batch_03_fix
+3000542,46578E63,Evige Asatro,Glittertind,leftfield,Saint-Petersburg,13:13:08,Friday,2026-04-24,batch_03_fix
+3000543,30D2B5EB,He Watches (feat Denise Simpson),New Jerusalem 3,blues,Moscow,08:08:09,Monday,2026-04-13,batch_03_fix
+3000544,AE8D1FD0,Radiate Blue Light,Zodiac Tribe,rockabilly,Moscow,09:19:00,Friday,2026-04-24,batch_03_fix
+3000545,0FFFBB52,İki Aşık,Ersay Uner,pop,Saint-Petersburg,13:21:53,Friday,2026-04-24,batch_03_fix
+3000546,C6535FB0,Let It,FRUM,k-pop,Saint-Petersburg,21:30:24,Wednesday,2026-04-22,batch_03_fix
+3000547,922656B9,Living on My Own,90er Musik Box,smooth,Saint-Petersburg,13:06:23,Wednesday,2026-04-22,batch_03_fix
+3000548,52570173,Ich bin ein Berliner,Marc Fisher,dance,Moscow,14:36:00,Friday,2026-04-10,batch_03_fix
+3000549,BB04243C,Long Long Time,Linda Ronstadt,chanson,Saint-Petersburg,09:41:57,Wednesday,2026-04-29,batch_03_fix
+3000550,E99DAC0A,Love Like Blood,Killing Joke,malaysian,Moscow,13:35:58,Friday,2026-05-01,batch_03_fix
+3000551,9802B177,Carnivore,Carnivore,metal,Saint-Petersburg,08:47:53,Friday,2026-05-01,batch_03_fix
+3000552,49132434,Salt,Bad Suns,electronic,Moscow,21:36:25,Wednesday,2026-04-29,batch_03_fix
+3000553,64DD09F9,Burning Rain 40,The Sailors,film,Saint-Petersburg,08:25:19,Wednesday,2026-04-29,batch_03_fix
+3000554,82044E28,Nun komm der Heiden Heiland BuxWV 211,Kei Koito,soul,Saint-Petersburg,13:33:40,Monday,2026-04-06,batch_03_fix
+3000555,0EA94A8C,Aquaman,Showbot,ukrrock,Saint-Petersburg,09:59:54,Friday,2026-05-01,batch_03_fix
+3000556,B2E976DE,Always Comes Back,JacobNeverhill,spiritual,Moscow,08:19:17,Wednesday,2026-04-29,batch_03_fix
+3000557,9316D977,Jeunesse d'occident,Keny Arkana,oceania,Moscow,21:56:22,Monday,2026-04-27,batch_03_fix
+3000558,80F4BFF5,Don't Go Away (feat. Lime Kid),Trapecia,anime,Saint-Petersburg,08:49:44,Monday,2026-04-13,batch_03_fix
+3000559,962306A8,Breathe In,Japanese Wallpaper,teen,Moscow,09:51:49,Friday,2026-04-24,batch_03_fix
+3000560,7D9DB88E,Na láma-sa,Corvus Corax,progmetal,Moscow,21:30:06,Monday,2026-04-27,batch_03_fix
+3000561,5B88D859,Noch nicht,Silbermond,pop,Moscow,20:57:36,Wednesday,2026-04-08,batch_03_fix
+3000562,0E39AF35,Ты и я,4POST,ruspop,Saint-Petersburg,20:29:46,Wednesday,2026-04-22,batch_03_fix
+3000563,6E9C54B3,За туманом,Юрий Кукин,neoklassik,Moscow,20:53:05,Monday,2026-04-20,batch_03_fix
+3000564,33FA6D9A,Check,Zebrahead,rockalternative,Moscow,08:14:43,Friday,2026-04-10,batch_03_fix
+3000565,EC176FD5,Hey You!,Dirty Cash,melodic,Moscow,14:25:54,Friday,2026-04-17,batch_03_fix
+3000566,AD078027,Taxi to Ritzy,Yapa,smooth,Saint-Petersburg,08:10:22,Monday,2026-04-27,batch_03_fix
+3000567,2EDB7EF7,Mamaschiba,Tune Brothers,jpop,Moscow,09:51:01,Wednesday,2026-04-29,batch_03_fix
+3000568,4FF609C2,Beggars,Mallory Knox,dubstep,Moscow,08:52:05,Friday,2026-04-24,batch_03_fix
+3000569,1BBA5938,Tongues,Joywave,tech,Moscow,13:14:28,Friday,2026-04-24,batch_03_fix
+3000570,F0695C3B,Phantom of the Opera,Elixer,newage,Moscow,21:03:00,Wednesday,2026-04-08,batch_03_fix
+3000571,961DCF72,Down with Love,Sara Gazarek,self,Saint-Petersburg,08:53:00,Monday,2026-04-27,batch_03_fix
+3000572,730A3B98,Land Of The Thousand Lakes,Unleashed,leftfield,Moscow,21:22:17,Friday,2026-05-01,batch_03_fix
+3000573,63600A89,X-Files 2009,Mike Nero,variété,Saint-Petersburg,14:05:43,Wednesday,2026-04-15,batch_03_fix
+3000574,7E3247A3,On a Slow Boat to China,Carol Welsman,jazz,Saint-Petersburg,13:15:49,Monday,2026-04-27,batch_03_fix
+3000575,B8CCAEB4,Silent Echo 73,Old Sailors,leftfield,Saint-Petersburg,09:36:08,Friday,2026-04-24,batch_03_fix
+3000576,6F63D99D,Wild River 17,Silver Comets,alternative,Moscow,14:18:46,Friday,2026-04-17,batch_03_fix
+3000577,AA950A3A,Betting Ground,An Old Fashioned Gunfight,world,Moscow,09:50:58,Friday,2026-04-17,batch_03_fix
+3000578,F237D683,Abba,Jordan Biel,spiritual,Saint-Petersburg,21:09:33,Friday,2026-04-24,batch_03_fix
+3000579,EC16699A,Electric Night 24,Silver Giants,folkrock,Moscow,13:14:18,Monday,2026-04-20,batch_03_fix
+3000580,B521A5F8,Heart of Stone,Magic Kingdom,rockalternative,Moscow,08:27:58,Friday,2026-05-01,batch_03_fix
+3000581,49CE0666,Show Me / Paranoid,Minecraft Brothers,pop,Saint-Petersburg,14:05:14,Friday,2026-04-24,batch_03_fix
+3000582,CF747D4F,Crimson Dance 76,Black Giants,eastern,Saint-Petersburg,13:28:39,Wednesday,2026-04-29,batch_03_fix
+3000583,E3988CBE,Артист,Игорь Шаров,russian,Moscow,08:41:55,Wednesday,2026-04-15,batch_03_fix
+3000584,EFBD026F,Я живу не унываю,Эдуард Хуснутдинов,club,Moscow,21:36:51,Wednesday,2026-04-22,batch_03_fix
+3000585,3C326D49,From the Hip,Brian Simpson,uzbek,Moscow,14:31:38,Wednesday,2026-04-08,batch_03_fix
+3000586,D8C3A0C1,Одержимость,Тропическая латиноамериканская вечеринка,tatar,Moscow,13:14:50,Monday,2026-04-13,batch_03_fix
+3000587,EEC17E68,Adagio for Strings Op. 11: Molto Adagio,Samuel Barber,frankreich,Moscow,09:55:13,Monday,2026-04-20,batch_03_fix
+3000588,1259883B,Midnight Mirror 77,Little Engines,korean,Moscow,21:43:17,Monday,2026-04-13,batch_03_fix
+3000589,61EA7D02,Mi Amor Campesino,Milly Quezada,classical,Moscow,14:04:45,Friday,2026-05-01,batch_03_fix
+3000590,933EFF52,Warcraft 3,Jan Hegenberg,folkmetal,Moscow,14:15:50,Wednesday,2026-04-29,batch_03_fix
+3000591,CB9D5D24,Blue Rain 68,Young Comets,epicmetal,Saint-Petersburg,20:40:58,Monday,2026-04-27,batch_03_fix
+3000592,A5FD28D8,Drank Like Hank,Brothers Osborne,funk,Moscow,20:56:19,Monday,2026-04-20,batch_03_fix
+3000593,7343BB01,Krypton,Magnesium,electronic,Saint-Petersburg,20:16:54,Wednesday,2026-04-08,batch_03_fix
+3000594,8F8427F9,Let It Move Ya,Bass Modulators,thrash,Moscow,09:09:01,Friday,2026-04-24,batch_03_fix
+3000595,47BDA522,Alley of Loneliness,Eugen Doga & Russian State Symphony Orchestra of Cinematography,postrock,Saint-Petersburg,13:23:37,Wednesday,2026-04-29,batch_03_fix
+3000596,DC434AB2,Hanging Tree,Dazzo,electronic,Saint-Petersburg,09:07:20,Wednesday,2026-04-15,batch_03_fix
+3000597,35FE3AB7,War,John Lavido & Starky,rusrap,Moscow,21:14:29,Friday,2026-04-24,batch_03_fix
+3000598,9DF4E02A,Hell on Heels,Blood On The Dance Floor,electronic,Saint-Petersburg,15:54:31,Friday,2026-04-24,batch_03_fix
+3000599,58879D58,The source,Tal Coleman,jazz,Saint-Petersburg,09:00:35,Friday,2026-05-01,batch_03_fix
+3000600,F373752C,Broken Record,Alex Ebert,smooth,Moscow,22:11:06,Wednesday,2026-04-29,batch_03_fix
+3000601,A6283778,По венам,ТОКИО,rusrock,Saint-Petersburg,20:32:44,Monday,2026-04-06,batch_03_fix
+3000602,9E93430B,Убивать звёзды,The Starkillers,thrash,Moscow,08:39:36,Friday,2026-05-01,batch_03_fix
+3000603,5919BAFC,Слепая ночь,#Полосатыйрейс,conjazz,Saint-Petersburg,20:56:13,Friday,2026-04-24,batch_03_fix
+3000604,EB3E3071,Burning Mirror 11,Silver Foxes,rockother,Moscow,20:14:47,Monday,2026-04-06,batch_03_fix
+3000605,124B4F2D,I'm the Man to Be,EL VY,indie,Saint-Petersburg,21:42:22,Wednesday,2026-04-08,batch_03_fix
+3000606,2C01E983,Ottokar's Sky,Tunnelvisions,indian,Moscow,13:46:18,Monday,2026-04-13,batch_03_fix
+3000607,8A0F3563,Die Taufe,Samsas Traum,rock,Saint-Petersburg,08:32:59,Wednesday,2026-04-15,batch_03_fix
+3000608,9020C894,Reason to Hate,Radium,dance,Moscow,13:18:41,Monday,2026-04-06,batch_03_fix
+3000609,1FA7D682,American Horror Story Main Theme,Halloween Allstars,miscellaneous,Saint-Petersburg,08:25:43,Wednesday,2026-04-15,batch_03_fix
+3000610,CEBF82CE,Slow Season 52,Old Sailors,tatar,Saint-Petersburg,21:29:12,Monday,2026-04-06,batch_03_fix
+3000611,71255BAD,The Stranger in Our Pictures,Hail the Sun,posthardcore,Moscow,20:51:36,Friday,2026-04-24,batch_03_fix
+3000612,D4E702BE,Hidden Train 65,Silver Comets,french,Moscow,20:39:06,Wednesday,2026-04-08,batch_03_fix
+3000613,58B6AAB9,Crimson Dance 11,Young Comets,techno,Saint-Petersburg,20:20:53,Friday,2026-04-24,batch_03_fix
+3000614,A2943D28,Wir sind überall,Oktoberklub,pop,Saint-Petersburg,21:12:36,Monday,2026-04-06,batch_03_fix
+3000615,9375A2F9,Rosy Apples,Evelyn Knight,jazz,Moscow,13:56:53,Friday,2026-04-10,batch_03_fix
+3000616,06F4BD99,Broken Echo 1,Silver Hours,rusrap,Moscow,08:44:26,Monday,2026-04-20,batch_03_fix
+3000617,7BC77EEF,Zanaith,Chucho Valdés E Irakere,tatar,Saint-Petersburg,09:26:52,Monday,2026-04-27,batch_03_fix
+3000618,696D7F76,Скажи откуда,Группа «ГРЕЙС»,chinese,Moscow,09:05:39,Friday,2026-04-24,batch_03_fix
+3000619,B5DB63BB,Cinderblox,Sonata Arctica,ruspop,Saint-Petersburg,21:16:06,Monday,2026-04-27,batch_03_fix
+3000620,B9E846B2,Where Sky Meets Sea,Kendra Springer,argentinetango,Saint-Petersburg,13:42:30,Monday,2026-04-06,batch_03_fix
+3000621,9EAC082C,Elevator Music (feat. Fergie),Golden,gitarre,Moscow,08:48:18,Friday,2026-05-01,batch_03_fix
+3000622,046ED01A,The Night The Lights Went Out In Georgia,Vicki Lawrence,new,Saint-Petersburg,20:33:07,Monday,2026-04-20,batch_03_fix
+3000623,E95FF6D4,Молодость,Дети курят,rock,Saint-Petersburg,20:06:01,Wednesday,2026-04-08,batch_03_fix
+3000624,5B5D8EB4,Рыбобог,Ephe,singer,Saint-Petersburg,21:23:21,Friday,2026-04-17,batch_03_fix
+3000625,490B805B,Bona Sera Signorina,Ray Ellington,jewish,Moscow,14:38:56,Monday,2026-04-13,batch_03_fix
+3000626,18E30A0E,Canção do Mar,Dulce Pontes,other,Moscow,09:15:05,Friday,2026-05-01,batch_03_fix
+3000627,3DD1A651,Oblivion,frank marocco,jazz,Saint-Petersburg,13:46:19,Friday,2026-04-17,batch_03_fix
+3000628,C9823B8A,Syneidesis,Trukers,local,Moscow,14:07:18,Wednesday,2026-04-22,batch_03_fix
+3000629,6AC49F1D,Down On The Farm,Guns N' Roses,rock,Saint-Petersburg,20:55:05,Wednesday,2026-04-22,batch_03_fix
+3000630,9DD16A00,Leap Of Faith [Chase and Status vocal],Hadouken!,ethnic,Saint-Petersburg,20:53:07,Friday,2026-04-17,batch_03_fix
+3000631,26AD44D4,Иду к тебе,Олег Верд,folk,Moscow,14:36:41,Monday,2026-04-27,batch_03_fix
+3000632,D80DEFA4,Relaxing Singing Bowls,Restful Music Consort,new,Saint-Petersburg,20:51:39,Wednesday,2026-04-29,batch_03_fix
+3000633,2E7D2F01,Music on My Teeth,DJ Koze,ethnic,Moscow,20:40:04,Monday,2026-04-20,batch_03_fix
+3000634,82F21B3A,Branwin's Secret,Lisa Lynne,uzbek,Saint-Petersburg,08:34:44,Wednesday,2026-04-15,batch_03_fix
+3000635,57FAED6D,I Feel Fire,The Galaxy,brazilian,Moscow,13:32:18,Friday,2026-05-01,batch_03_fix
+3000636,0F2CFF46,Full Circle,HÆLOS,rnr,Saint-Petersburg,20:25:19,Wednesday,2026-04-22,batch_03_fix
+3000637,F5CABABE,Wild,Chymes,soul,Moscow,13:10:13,Friday,2026-04-24,batch_03_fix
+3000638,0EC41DE7,Aura,Omega Massif,deutschrock,Moscow,21:27:06,Wednesday,2026-04-15,batch_03_fix
+3000639,04F92088,Preacher Man,Sinner & James,newage,Moscow,21:55:58,Wednesday,2026-04-15,batch_03_fix
+3000640,0C16064C,Om Sri Rama Jaya Rama Jaya Jaya Rama,Thomas Barquee,european,Moscow,13:52:22,Wednesday,2026-04-08,batch_03_fix
+3000641,F713BE5B,A Monster Like Me,Mørland & Debrah Scarlett,trip,Moscow,09:53:52,Friday,2026-04-17,batch_03_fix
+3000642,2B489236,Those Were The Days,József Lendvay,classical,Saint-Petersburg,21:22:28,Monday,2026-04-06,batch_03_fix
+3000643,A9FE9A71,Still They Pray,Cough,uzbek,Saint-Petersburg,21:36:42,Friday,2026-04-17,batch_03_fix
+3000644,892171BE,Got It Got It,Packman,rap,Moscow,14:19:22,Wednesday,2026-04-22,batch_03_fix
+3000645,6253DDED,Lost City 3,Old Wolves,posthardcore,Moscow,08:34:51,Monday,2026-04-06,batch_03_fix
+3000646,792E09FF,Last Christmas,KEYTALK,rock,Moscow,09:24:42,Wednesday,2026-04-08,batch_03_fix
+3000647,67606717,Passionately,Simone Vitullo,variété,Moscow,20:24:11,Friday,2026-04-24,batch_03_fix
+3000648,60471A13,Tango nada,Danilo Venturi,world,Saint-Petersburg,08:39:31,Friday,2026-04-10,batch_03_fix
+3000649,90755FE5,Твои глаза,Ияра,downtempo,Moscow,09:36:57,Friday,2026-04-17,batch_03_fix
+3000650,3D6A2D53,Mary Magdalene,Happy Chemicals & Nick Logan,electronic,Moscow,09:08:31,Wednesday,2026-04-22,batch_03_fix
+3000651,483012CB,Winnie the Pooh and the Honey Tree,Laurie Main,rhythm,Moscow,09:10:37,Wednesday,2026-04-08,batch_03_fix
+3000652,4323C7A7,Lost Sky 14,Silver Giants,shanson,Saint-Petersburg,09:39:19,Wednesday,2026-04-15,batch_03_fix
+3000653,6D6EF0C1,Youth on the Run,Steven Stern,choral,Moscow,09:26:06,Friday,2026-05-01,batch_03_fix
+3000654,78EC4503,Uranium Rock - Original,Warren Smith,worldbeat,Saint-Petersburg,20:51:11,Friday,2026-04-17,batch_03_fix
+3000655,4C9D942A,Scorned,Hypnogaja,rock,Saint-Petersburg,14:30:17,Wednesday,2026-04-15,batch_03_fix
+3000656,D5FBF066,Tear You Down,Brookes Brothers,new,Moscow,13:34:19,Wednesday,2026-04-15,batch_03_fix
+3000657,DF6EFCA7,Cavalier des neiges Pt. 1,Wax Tailor,soundtrack,Saint-Petersburg,20:50:12,Friday,2026-05-01,batch_03_fix
+3000658,62E1B964,Piano Trio No. 2 in E-Flat Major Op. 100 D. 929: II. Andante con moto,Jacob Lateiner,alternative,Moscow,21:54:27,Friday,2026-05-01,batch_03_fix
+3000659,2CBC6914,Mad Dog Live,Little Bob,relax,Saint-Petersburg,20:41:32,Wednesday,2026-04-29,batch_03_fix
+3000660,21E7C544,Save Me,Clout,punk,Moscow,14:34:02,Monday,2026-04-13,batch_03_fix
+3000661,B3A95CE3,MT: C,Sawtooth,electronic,Saint-Petersburg,08:44:24,Friday,2026-05-01,batch_03_fix
+3000662,B5496034,Blue Night 60,Black Poets,french,Moscow,14:00:25,Wednesday,2026-04-29,batch_03_fix
+3000663,D8E9EEBA,Electric Waves 69,Old Giants,pop,Moscow,09:54:16,Friday,2026-04-10,batch_03_fix
+3000664,462B7B4B,Chad F. The Tick And Sax Mix,B. Fleischmann,electronic,Saint-Petersburg,21:03:40,Friday,2026-04-24,batch_03_fix
+3000665,5C046462,Весна,ЕжеВикА,children,Moscow,20:03:40,Wednesday,2026-04-15,batch_03_fix
+3000666,2BA6C1A3,Old Soul,Blue,blues,Moscow,20:52:17,Wednesday,2026-04-22,batch_03_fix
+3000667,5A010A14,Fade All My Life,Unlike Pluto,punjabi,Moscow,14:14:41,Wednesday,2026-04-15,batch_03_fix
+3000668,B1EFC05A,Deus in Nomine Tuo,Texas Boys Choir,classical,Moscow,14:40:19,Wednesday,2026-04-15,batch_03_fix
+3000669,5BEADB74,Oh Baby Baby It's a Wild World,Red Illusions,gitarre,Moscow,14:06:11,Friday,2026-04-17,batch_03_fix
+3000670,BB3FE496,Будь как Будда,Вячеслав Бутусов,rusrock,Saint-Petersburg,09:49:27,Friday,2026-04-17,batch_03_fix
+3000671,5CD6F1FC,The Age Of Love,Age Of Love,dance,Saint-Petersburg,08:50:49,Wednesday,2026-04-08,batch_03_fix
+3000672,73D598A9,Neon Season 76,Young Strangers,instrumental,Moscow,20:00:14,Wednesday,2026-04-15,batch_03_fix
+3000673,39F5783E,Jingle Bells,Amasic,oceania,Saint-Petersburg,14:23:18,Friday,2026-04-17,batch_03_fix
+3000674,9926D0FF,Time to Do,Level 2,dance,Saint-Petersburg,13:04:47,Wednesday,2026-04-15,batch_03_fix
+3000675,CDF99345,Have Yourself a Merry Little Christmas,Escala,dub,Moscow,09:51:46,Friday,2026-05-01,batch_03_fix
+3000676,980E7CCB,Shame feat. Scarlett Quinn,Mark Lower,ambient,Moscow,14:11:38,Monday,2026-04-27,batch_03_fix
+3000677,C9A547B5,Silent Waves 50,Royal Foxes,folklore,Moscow,08:54:06,Monday,2026-04-27,batch_03_fix
+3000678,9E09A21A,Bad Meets Evil (feat. Eminem & Royce),Hip Hop All Stars,hiphop,Moscow,09:23:25,Friday,2026-05-01,batch_03_fix
+3000679,49CE0666,Flueben,Jokeren,hiphop,Saint-Petersburg,20:50:54,Friday,2026-04-24,batch_03_fix
+3000680,8C84A9E8,Айсберг,Vc,world,Moscow,14:33:35,Monday,2026-04-06,batch_03_fix
+3000681,9DE5282D,Boy In The Picture,Kid Crème,house,Moscow,09:14:15,Monday,2026-04-27,batch_03_fix
+3000682,9ACA117C,Oh What a Beautiful Morning,Billy Porter,variété,Moscow,13:50:35,Wednesday,2026-04-08,batch_03_fix
+3000683,34710465,Peer Gynt - Incidental Music: 3. In the Hall of the Mountain King,Ilse Hollweg/Beecham Choral Society/Royal Philharmonic Orchestra/Sir Thomas Beecham,classical,Saint-Petersburg,21:56:40,Monday,2026-04-06,batch_03_fix
+3000684,2F1A17BF,Lush Life,Zara Larsson,indie,Moscow,14:18:52,Monday,2026-04-20,batch_03_fix
+3000685,88E6359E,Lapis Lazuli,01 N,electronic,Saint-Petersburg,09:46:36,Monday,2026-04-27,batch_03_fix
+3000686,B8EA5A3E,Without A Song,Lawrence Tibbett,gitarre,Moscow,13:02:04,Friday,2026-04-17,batch_03_fix
+3000687,C42CCBA7,On & On (feat. Conrad),Mike Stud,international,Saint-Petersburg,20:28:56,Monday,2026-04-27,batch_03_fix
+3000688,8B0A260F,Vieuxtemps : Violin Concerto No.4 in D minor Op.31 : II Adagio religioso,Alexander Markov Lawrence Renes & Monte-Carlo Philharmonic Orchestra,european,Moscow,20:26:27,Monday,2026-04-13,batch_03_fix
+3000689,83E87856,Take Me Higher,IZAH,beats,Moscow,13:50:33,Wednesday,2026-04-22,batch_03_fix
+3000690,FD7D03FF,Straight to the Heart,Sina Vodjani,newage,Moscow,14:52:41,Monday,2026-04-06,batch_03_fix
+3000691,B02878FA,Dreamdancer 2013,Liquid Soul,chill,Moscow,20:53:21,Wednesday,2026-04-15,batch_03_fix
+3000692,B2F87BE0,To the Sky,DJ Jordan,americana,Moscow,08:57:56,Wednesday,2026-04-29,batch_03_fix
+3000693,B0A2B9F1,Party Like It's Your Birthday,Studio Killers,samba,Saint-Petersburg,13:40:30,Friday,2026-05-01,batch_03_fix
+3000694,C8AC2871,I'm a Vip,Nigel Thompson,hiphop,Moscow,21:27:55,Monday,2026-04-20,batch_03_fix
+3000695,2EAC88D3,Fishbone,Christian Fischer,jazz,Moscow,09:16:53,Friday,2026-05-01,batch_03_fix
+3000696,619A953C,Luna,Leo Milagres,french,Moscow,14:50:15,Friday,2026-04-17,batch_03_fix
+3000697,258D3D9B,Moon,Bian,techno,Saint-Petersburg,21:12:19,Monday,2026-04-20,batch_03_fix
+3000698,01E1D04F,Snow,Jome,marschmusik,Moscow,08:23:01,Wednesday,2026-04-22,batch_03_fix
+3000699,52F33B6B,Another,Tony Igy,classicmetal,Saint-Petersburg,08:02:51,Monday,2026-04-13,batch_03_fix
+3000700,3F80F13B,Sing With Me,Scarlet pills,soul,Moscow,13:05:27,Wednesday,2026-04-29,batch_03_fix
+3000701,A9D51748,Mr Sandman,The Lifted,electronic,Saint-Petersburg,09:26:02,Monday,2026-04-27,batch_03_fix
+3000702,EAF6A817,Point of View,Jo Mersa Marley,celtic,Moscow,09:04:17,Wednesday,2026-04-08,batch_03_fix
+3000703,0707C14A,Amnesia,Chumbawamba,self,Moscow,21:10:25,Wednesday,2026-04-15,batch_03_fix
+3000704,3FD8A681,Rolling Home,Freddy Quinn,latin,Saint-Petersburg,13:09:00,Wednesday,2026-04-08,batch_03_fix
+3000705,A3E3B2A5,The Traveler,The Shillelagh Lads,mood,Saint-Petersburg,14:45:07,Wednesday,2026-04-15,batch_03_fix
+3000706,40740733,All Away,Art of Shades,POP,Saint-Petersburg,13:36:37,Wednesday,2026-04-08,batch_03_fix
+3000707,D46A7AD6,Earth Spirits,Denebulae,rancheras,Moscow,21:21:20,Monday,2026-04-13,batch_03_fix
+3000708,C239B913,I'm Alright,Great White,rock,Saint-Petersburg,08:06:01,Friday,2026-05-01,batch_03_fix
+3000709,25E102A2,Serene Study,ConcentrationMusic,world,Moscow,13:55:43,Wednesday,2026-04-15,batch_03_fix
+3000710,2FE833C7,Листья жёлтые,"Группа ""Садовое кольцо""",ruspop,Saint-Petersburg,08:31:42,Friday,2026-05-01,batch_03_fix
+3000711,9B32E326,Sweet Dreams... (feat. Emily Browning),Zepfire,chinese,Moscow,14:34:55,Monday,2026-04-27,batch_03_fix
+3000712,B2DAE523,I Think They Like Me,Dem Franchize Boyz,drum,Moscow,20:40:14,Friday,2026-05-01,batch_03_fix
+3000713,3978AD0E,Shadowborn,Crystal Gates,electropop,Moscow,13:22:23,Friday,2026-04-17,batch_03_fix
+3000714,C269CD77,Fantaisie-impromptu in C sharp minor Op. 66,Augustin Anievas,rockalternative,Saint-Petersburg,13:21:50,Monday,2026-04-13,batch_03_fix
+3000715,27DE49E4,Despacito,Connie Isla,film,Moscow,21:32:15,Wednesday,2026-04-15,batch_03_fix
+3000716,A21B9D9F,Mind over Matter,Tabata Training Tracks,western,Saint-Petersburg,13:26:14,Wednesday,2026-04-08,batch_03_fix
+3000717,21907798,My Name,From Ashes to New,muslim,Moscow,09:47:33,Monday,2026-04-27,batch_03_fix
+3000718,28F2111D,Под Монатика,Дима Вебер,pop,Saint-Petersburg,22:14:25,Wednesday,2026-04-15,batch_03_fix
+3000719,E4FC4B7B,The Entity,Stonebank,breakbeat,Saint-Petersburg,13:23:13,Wednesday,2026-04-08,batch_03_fix
+3000720,E924D4AD,Atmosphere,Kerri Chandler,samba,Saint-Petersburg,21:30:14,Friday,2026-04-17,batch_03_fix
+3000721,4802D379,Slights and Slings,Jae Sinnett,flamenco,Moscow,14:09:27,Wednesday,2026-04-08,batch_03_fix
+3000722,5F237D53,For Her,KENDL,international,Moscow,21:07:49,Wednesday,2026-04-08,batch_03_fix
+3000723,E3C4F5C6,Silent Light 1,Little Wolves,chill,Moscow,09:32:46,Wednesday,2026-04-08,batch_03_fix
+3000724,A8AE9169,Lloraras,la Sensacion,world,Saint-Petersburg,13:47:03,Wednesday,2026-04-08,batch_03_fix
+3000725,9794CB83,Crimson City 89,Silver Hours,rusrock,Saint-Petersburg,09:49:36,Wednesday,2026-04-29,batch_03_fix
+3000726,D2418B66,My Shit's Fucked Up,Troubled Horse,electronic,Moscow,20:03:40,Monday,2026-04-20,batch_03_fix
+3000727,05E12167,Concerto for Violin and Orchestra in D Major Op. 61 Larghetto,Геннадий Рождественский,classical,Saint-Petersburg,09:11:20,Monday,2026-04-13,batch_03_fix
+3000728,8CE71E8B,Bermuda,Ange,film,Moscow,13:33:32,Friday,2026-04-10,batch_03_fix
+3000729,3A9D0A97,The Lament of Eustace Scrubb,The Oh Hellos,stonerrock,Saint-Petersburg,20:46:29,Friday,2026-05-01,batch_03_fix
+3000730,B1E33CB1,The Journey,Rido,chanson,Saint-Petersburg,20:36:18,Monday,2026-04-20,batch_03_fix
+3000731,D1BF1E1A,Murhehuone,Noumena,metal,Moscow,13:29:01,Friday,2026-04-24,batch_03_fix
+3000732,F060028F,Rape Me - (Tribute to Nirvana),Smells Like,industrial,Moscow,09:49:48,Monday,2026-04-13,batch_03_fix
+3000733,72CF3759,Game of Thrones Theme (Main Theme),#1 Halloween TV & Movie Th...,house,Saint-Petersburg,14:12:29,Wednesday,2026-04-22,batch_03_fix
+3000734,2B40BC6A,Tell Me That You Tried,Devault,jpop,Moscow,13:13:53,Wednesday,2026-04-29,batch_03_fix
+3000735,CE3AA62D,Sudden Attack,Jucy,posthardcore,Saint-Petersburg,09:53:38,Wednesday,2026-04-08,batch_03_fix
+3000736,8675826B,Crimson Sky 71,Northern Strangers,tradjazz,Moscow,13:25:38,Wednesday,2026-04-29,batch_03_fix
+3000737,20A906AA,Do You Speak English (Duet),Carike Keuzenkamp,punk,Moscow,09:14:26,Monday,2026-04-20,batch_03_fix
+3000738,872F484A,Вот это новости,Данила Дунаев,brazilian,Moscow,08:46:08,Monday,2026-04-20,batch_03_fix
+3000739,3858A8A4,Slow Fire 71,Royal Hours,trip,Moscow,13:47:04,Wednesday,2026-04-22,batch_03_fix
+3000740,0FC6EDDC,Detritus,Disasterpeace,miscellaneous,Saint-Petersburg,13:09:50,Monday,2026-04-27,batch_03_fix
+3000741,069864E8,Monsterman,Dirkschneider,russian,Saint-Petersburg,14:27:11,Monday,2026-04-13,batch_03_fix
+3000742,2D15E20D,Four On Six,Wes Montgomery,rockother,Saint-Petersburg,09:54:04,Wednesday,2026-04-15,batch_03_fix
+3000743,8E101A2E,Ваши мамки,Саша Скул,rusrap,Saint-Petersburg,21:48:26,Monday,2026-04-27,batch_03_fix
+3000744,0C3E3379,Floating,RZLZ,alternative,Moscow,21:33:47,Monday,2026-04-13,batch_03_fix
+3000745,F4B7041F,Borat Rakshamash,Voice Express,western,Moscow,08:03:16,Friday,2026-04-24,batch_03_fix
+3000746,3E20ED02,Fuck the System,Unexist,death,Moscow,14:46:09,Friday,2026-04-17,batch_03_fix
+3000747,6CE79178,Dark Side Of My Heart,Accept,country,Moscow,08:18:45,Wednesday,2026-04-08,batch_03_fix
+3000748,0C54CF2E,Distant Garden 49,Black Comets,oceania,Moscow,14:51:49,Monday,2026-04-13,batch_03_fix
+3000749,49762B29,Paha Vaanii,Marko Haavisto & Poutahaukat,psychedelic,Moscow,14:43:24,Wednesday,2026-04-29,batch_03_fix
+3000750,C08F15D4,Magic Potion,Merlin,smooth,Saint-Petersburg,20:54:20,Friday,2026-04-10,batch_03_fix
+3000751,ABE5D247,Sweet About Me,Gabby Nella,broadway,Saint-Petersburg,14:08:42,Friday,2026-04-24,batch_03_fix
+3000752,EE42035B,Who We Are,Ambray,folkmetal,Moscow,20:16:19,Wednesday,2026-04-22,batch_03_fix
+3000753,7216A5D3,Last River 54,Northern Giants,hardcore,Moscow,20:40:07,Wednesday,2026-04-08,batch_03_fix
+3000754,DD6B765B,Who Do You Love?,Seb's Music Shop,blues,Saint-Petersburg,14:02:28,Wednesday,2026-04-15,batch_03_fix
+3000755,490EE836,Tortura,Yamira,tango,Moscow,20:30:29,Monday,2026-04-27,batch_03_fix
+3000756,B5753748,My Heaven,Alex M.O.R.P.H.,dance,Moscow,21:31:39,Monday,2026-04-27,batch_03_fix
+3000757,08280E09,Slow Sky 52,Old Comets,alternative,Saint-Petersburg,13:09:59,Wednesday,2026-04-29,batch_03_fix
+3000758,77E7EFE3,Golden Train 12,Black Wolves,dance,Saint-Petersburg,14:33:56,Wednesday,2026-04-29,batch_03_fix
+3000759,D0DDF148,I See a Victory,Kim Burrell,leftfield,Moscow,21:23:50,Friday,2026-04-17,batch_03_fix
+3000760,2A957A5E,Despacito,Orquesta Poncela,tango,Moscow,09:07:32,Monday,2026-04-20,batch_03_fix
+3000761,9B821D00,Right Now,Bubadot,electronic,Saint-Petersburg,20:43:23,Friday,2026-05-01,batch_03_fix
+3000762,A71B4EFB,The Wolf,Hi-Finesse,blues,Saint-Petersburg,14:51:14,Friday,2026-04-10,batch_03_fix
+3000763,528B72D9,Spider,Herbie Hancock,rusrap,Moscow,21:01:00,Monday,2026-04-20,batch_03_fix
+3000764,DDB25706,No. 3 in G-Flat Major,Frèdèric Schubert,piano,Saint-Petersburg,20:39:18,Wednesday,2026-04-29,batch_03_fix
+3000765,D0648F48,Music For Life,Hi-Tek,newage,Moscow,13:48:39,Wednesday,2026-04-08,batch_03_fix
+3000766,0376C5B8,The Time Traveller,Getsix,electronic,Saint-Petersburg,08:38:49,Monday,2026-04-20,batch_03_fix
+3000767,AAE96739,I Hated,The Elijah,frankreich,Saint-Petersburg,09:42:45,Monday,2026-04-13,batch_03_fix
+3000768,601D60BF,Something To Dance About,Dinah Shore,melodic,Saint-Petersburg,09:13:47,Wednesday,2026-04-22,batch_03_fix
+3000769,7F4F640B,Tug of War Intestines,Skinless,christian,Moscow,21:00:17,Wednesday,2026-04-29,batch_03_fix
+3000770,C8626206,Shame Shame Shame,The Enigmatic Foe,ambient,Saint-Petersburg,13:45:28,Wednesday,2026-04-15,batch_03_fix
+3000771,0549CFA8,La fiction,Joe Black,hiphop,Saint-Petersburg,13:22:50,Friday,2026-04-24,batch_03_fix
+3000772,4FF609C2,La Serenissima,Loreena McKennitt,world,Saint-Petersburg,20:21:26,Wednesday,2026-04-29,batch_03_fix
+3000773,E7C95F9B,Magic,Rayana Jay,singer,Moscow,20:46:30,Monday,2026-04-20,batch_03_fix
+3000774,0B0D0D5F,No Satisfaction,Rockie Fresh,rap,Saint-Petersburg,21:33:47,Wednesday,2026-04-22,batch_03_fix
+3000775,4E282F58,Lost Sky 97,Silver Foxes,postrock,Moscow,08:54:18,Friday,2026-04-17,batch_03_fix
+3000776,EC176FD5,Fine Girl,ZieZie,pop,Saint-Petersburg,13:03:48,Wednesday,2026-04-29,batch_03_fix
+3000777,6A385493,Randjo,Djedjotronic,lounge,Moscow,09:15:39,Friday,2026-04-17,batch_03_fix
+3000778,1C21CC3E,Flies,Plunkett,rock,Saint-Petersburg,08:00:17,Friday,2026-05-01,batch_03_fix
+3000779,E22630DE,Veiled,Federico Albanese,jpop,Saint-Petersburg,20:57:05,Friday,2026-04-24,batch_03_fix
+3000780,15A5F070,Rastaman,Hypnoxock,european,Moscow,08:03:22,Monday,2026-04-20,batch_03_fix
+3000781,D439A406,Merge,Angelight,progmetal,Moscow,21:25:59,Friday,2026-05-01,batch_03_fix
+3000782,319C13BD,Летом и зимой,Гансэлло,folktronica,Saint-Petersburg,08:54:37,Monday,2026-04-27,batch_03_fix
+3000783,5ABFAE1A,Silent Fire 34,Old Foxes,meditative,Moscow,20:50:51,Friday,2026-04-24,batch_03_fix
+3000784,6729938B,I'm a Demon,Amaral,bluegrass,Moscow,14:58:28,Monday,2026-04-27,batch_03_fix
+3000785,C49EC127,Dawn,The Meditone Project,traditional,Saint-Petersburg,21:48:48,Wednesday,2026-04-15,batch_03_fix
+3000786,66A68AFA,Wild Waves 49,Old Poets,conjazz,Saint-Petersburg,08:16:30,Monday,2026-04-27,batch_03_fix
+3000787,A9CC8426,Slow Coach,Alan Barnes,jazz,Saint-Petersburg,09:55:00,Monday,2026-04-20,batch_03_fix
+3000788,60DBAB38,Hypnotised,Oakenfold feat. Tiff Lacey,arabesk,Moscow,21:04:06,Monday,2026-04-13,batch_03_fix
+3000789,A8EE054F,In Another World,Mazes and Waves,ambient,Moscow,21:24:36,Friday,2026-04-17,batch_03_fix
+3000790,5A8DCC6B,Rope,40 Below Summer,rock,Saint-Petersburg,08:10:41,Friday,2026-04-10,batch_03_fix
+3000791,8B290F31,Lost Dreams 38,Old Comets,chill,Moscow,13:19:59,Wednesday,2026-04-08,batch_03_fix
+3000792,48E5ABC2,No Further,Terminator X,chill,Saint-Petersburg,13:05:23,Wednesday,2026-04-29,batch_03_fix
+3000793,E8298E08,On a Bus to St. Cloud,Gretchen Peters,caribbean,Moscow,20:36:40,Wednesday,2026-04-08,batch_03_fix
+3000794,BDA6FF3D,Hi Tom,Dortmund,vi,Moscow,13:41:51,Wednesday,2026-04-22,batch_03_fix
+3000795,7ED8A5C1,Последняя поэма,the Room Orchestra,synthpop,Moscow,14:07:21,Friday,2026-04-17,batch_03_fix
+3000796,BB341598,Volumes,Happy Chemicals & Nick Logan,disco,Saint-Petersburg,13:29:33,Wednesday,2026-04-08,batch_03_fix
+3000797,4A844D10,Hidden Echo 64,Old Engines,latin,Moscow,20:30:27,Friday,2026-04-10,batch_03_fix
+3000798,1EAA6013,Busman's Holiday,Allah-Las,cantautori,Moscow,14:30:09,Friday,2026-04-24,batch_03_fix
+3000799,A678D707,300 Violin Orchestra,Jorge Quintero,eurofolk,Saint-Petersburg,14:15:42,Monday,2026-04-06,batch_03_fix
+3000800,5313EC55,По краю,Ток,urban,Moscow,08:18:45,Wednesday,2026-04-08,batch_03_fix
+3000801,4494802B,Space Game,Filos,dance,Saint-Petersburg,14:48:32,Wednesday,2026-04-29,batch_03_fix
+3000802,9ACA117C,Gravel Road,Blues Bastards,rock,Saint-Petersburg,09:15:43,Friday,2026-04-24,batch_03_fix
+3000803,AA06D1A5,Zephyr,Thomas Feelman SOVTH,house,Saint-Petersburg,09:38:59,Friday,2026-05-01,batch_03_fix
+3000804,59F90000,The Snow,The White Album,electropop,Saint-Petersburg,14:14:03,Monday,2026-04-27,batch_03_fix
+3000805,A1975358,Carmen Suite #2 - Habañera,Janos Sandor,indie,Saint-Petersburg,08:51:16,Wednesday,2026-04-22,batch_03_fix
+3000806,B9DC5535,Вендиго,Ка-тет,argentinetango,Moscow,14:40:16,Friday,2026-04-24,batch_03_fix
+3000807,5296612E,Grå,Kölsch,deutschrock,Moscow,21:12:11,Monday,2026-04-20,batch_03_fix
+3000808,4AFC95C1,No Justice,DJ Madd,neoklassik,Moscow,14:22:10,Friday,2026-04-24,batch_03_fix
+3000809,7B420670,Randy Dandy,Kalle Pohl,balkan,Moscow,09:11:27,Monday,2026-04-27,batch_03_fix
+3000810,8CA8827A,1/2,Саша Алмазова и Non Cadenza,rockalternative,Moscow,13:57:30,Friday,2026-04-24,batch_03_fix
+3000811,84BF4BF1,One Time,Trouble Andrew,rock,Saint-Petersburg,08:45:41,Monday,2026-04-27,batch_03_fix
+3000812,3724F220,Wolf Like Me,Wolf-Face,retro,Moscow,13:10:32,Monday,2026-04-06,batch_03_fix
+3000813,FFA4D4E9,Just Try It,Marie Therese,western,Moscow,09:18:44,Friday,2026-05-01,batch_03_fix
+3000814,2BF50EE0,"Happy Together (From ""Minions"")",The Golden Oldies,folk,Moscow,14:41:42,Wednesday,2026-04-15,batch_03_fix
+3000815,5431C9BC,For the art of Love and the Making (1 track w/ 43 sections),Beyond Twilight,progmetal,Saint-Petersburg,09:39:29,Wednesday,2026-04-22,batch_03_fix
+3000816,A9FE9A71,Pumped up Kicks,Chilled Aqua,karaoke,Saint-Petersburg,14:03:01,Monday,2026-04-13,batch_03_fix
+3000817,6619B740,Like Old Times,Underground,caribbean,Moscow,14:59:36,Monday,2026-04-20,batch_03_fix
+3000818,2B0E5D48,Papa Loved Mama,Country Studio Crew,blues,Saint-Petersburg,14:14:42,Wednesday,2026-04-15,batch_03_fix
+3000819,BE7E7956,Звонки,3G,argentinetango,Saint-Petersburg,08:20:05,Monday,2026-04-06,batch_03_fix
+3000820,17DB821C,Santa Claus Won´t Come This Year,Charlie Stewart,gangsta,Saint-Petersburg,14:59:56,Monday,2026-04-27,batch_03_fix
+3000821,D6ADDFAA,Beltaine,Inkubus Sukkubus,rock,Saint-Petersburg,09:35:17,Wednesday,2026-04-08,batch_03_fix
+3000822,E1A98CA9,Muérdago - Mistletoe (Tribute to Justin Bieber),Xmas Machine,chinese,Moscow,13:00:03,Friday,2026-04-10,batch_03_fix
+3000823,F8B7AD0D,Winter Echo 18,Young Sailors,soundtrack,Saint-Petersburg,09:07:04,Friday,2026-04-17,batch_03_fix
+3000824,A9E611CA,The Lakota a Peaceful Nation,Geoff Zanelli,videogame,Moscow,21:24:43,Friday,2026-05-01,batch_03_fix
+3000825,D54FC7F7,Boots on the Ground,Daniel Crommie,holiday,Saint-Petersburg,14:43:58,Friday,2026-04-24,batch_03_fix
+3000826,56EDD05A,Chip 'n' Dales Rescue,LA Session Musos,anime,Saint-Petersburg,20:53:27,Friday,2026-04-24,batch_03_fix
+3000827,0E7793C7,Like a Lullaby,Axel Thesleff,dnb,Saint-Petersburg,09:08:18,Monday,2026-04-20,batch_03_fix
+3000828,53798234,Гори,Утро в тебе,downtempo,Moscow,09:53:35,Friday,2026-05-01,batch_03_fix
+3000829,ECDF0E0E,All By Myself,Elias Hämäläinen,pop,Saint-Petersburg,13:13:45,Wednesday,2026-04-15,batch_03_fix
+3000830,D39D28C6,Ballade Pour Adeline,Caroline Stohr,classical,Saint-Petersburg,21:01:38,Friday,2026-04-10,batch_03_fix
+3000831,377B8C0B,Старуха покупает капусту,Евгений Весник,fairytail,Saint-Petersburg,08:50:38,Wednesday,2026-04-29,batch_03_fix
+3000832,1CD42A92,You Better Stop It,Barbara Mason,rnb,Saint-Petersburg,13:41:23,Monday,2026-04-13,batch_03_fix
+3000833,226C0B55,Hidden Horizon 2,Northern Giants,contemporary,Saint-Petersburg,13:20:52,Wednesday,2026-04-15,batch_03_fix
+3000834,44A8489F,Selfish Prayer,Piemont,adult,Moscow,08:26:48,Friday,2026-04-10,batch_03_fix
+3000835,0F65A187,I Hope You Dance,Lee Ann Womack,tango,Moscow,08:07:00,Friday,2026-04-10,batch_03_fix
+3000836,BC61D24F,Crystal Shadows 79,Little Engines,club,Saint-Petersburg,13:50:10,Monday,2026-04-06,batch_03_fix
+3000837,3D6A2D53,March of Progress,Malo,synthpop,Saint-Petersburg,09:20:08,Friday,2026-04-24,batch_03_fix
+3000838,978876F7,Don't Leave,Faithless,brazilian,Moscow,08:43:18,Monday,2026-04-20,batch_03_fix
+3000839,7662C5E4,Love Me Like You,The Magic Numbers,folkmetal,Moscow,09:25:20,Friday,2026-05-01,batch_03_fix
+3000840,323E3072,Now,Jonathan Groff,easy,Saint-Petersburg,09:47:53,Monday,2026-04-06,batch_03_fix
+3000841,C2B7EEE7,Crimson Night 41,Old Foxes,electropop,Moscow,14:20:20,Wednesday,2026-04-29,batch_03_fix
+3000842,BBC61F46,Holy Days,Sean McConnell,singer,Saint-Petersburg,21:26:35,Monday,2026-04-06,batch_03_fix
+3000843,64579A93,Old School Romance,Celestal,urban,Moscow,09:12:20,Friday,2026-04-10,batch_03_fix
+3000844,20D2BD58,Was wollen wir trinken sieben Tage lang,Heart Of Gold,pop,Saint-Petersburg,08:07:26,Wednesday,2026-04-29,batch_03_fix
+3000845,35EDA026,All Out,Haley & Michaels,neoklassik,Saint-Petersburg,13:14:22,Friday,2026-05-01,batch_03_fix
+3000846,75AFCC01,Summer Road 80,Young Comets,electronic,Saint-Petersburg,08:04:57,Friday,2026-04-10,batch_03_fix
+3000847,C13CBCF4,Şampiyon,Hadise,ragga,Moscow,14:20:48,Monday,2026-04-06,batch_03_fix
+3000848,7275381C,Кореш на колесах,АНИ,eastern,Saint-Petersburg,13:13:56,Monday,2026-04-20,batch_03_fix
+3000849,25FF5793,Stranger,Peking Duk,new,Saint-Petersburg,13:27:26,Friday,2026-04-17,batch_03_fix
+3000850,AA06D1A5,"Jealousy ""Lucy""",Patrick Letoile,mpb,Moscow,20:50:03,Monday,2026-04-06,batch_03_fix
+3000851,70BFA7EF,Wrong Love,Alex Aris,podcasts,Moscow,21:45:28,Wednesday,2026-04-08,batch_03_fix
+3000852,31A44095,Master of Puppets,Cover It Up,german,Saint-Petersburg,20:30:03,Wednesday,2026-04-08,batch_03_fix
+3000853,DB364A26,Give 'em What They Want,American Gentlemen,beats,Moscow,20:23:32,Friday,2026-04-17,batch_03_fix
+3000854,55F1B687,Comedown,Dani Sbert,folkrock,Moscow,13:31:43,Wednesday,2026-04-29,batch_03_fix
+3000855,2BA6C1A3,Ни кому,Хэйлон Боб,rock,Moscow,20:26:59,Monday,2026-04-27,batch_03_fix
+3000856,DA422398,Falling In Love,She Said Disco,dance,Saint-Petersburg,09:12:36,Friday,2026-04-24,batch_03_fix
+3000857,2B7BC03D,Dark-Haired Girl,Lilitu,tradjazz,Moscow,14:40:10,Wednesday,2026-04-29,batch_03_fix
+3000858,B33995EB,Seven Seconds,Latin System,jewish,Moscow,14:37:40,Wednesday,2026-04-29,batch_03_fix
+3000859,13DCB96C,James Speaks to the Galaxy,Ezra Collective,jazz,Saint-Petersburg,08:14:04,Monday,2026-04-13,batch_03_fix
+3000860,2751CE65,Bog Bar,Svartby,metal,Moscow,13:09:53,Monday,2026-04-13,batch_03_fix
+3000861,F50EDACD,Stay Sick,Black Feet,eurofolk,Moscow,13:05:46,Monday,2026-04-27,batch_03_fix
+3000862,49FB6626,Blue Story 40,Royal Wolves,samba,Moscow,20:29:10,Friday,2026-05-01,batch_03_fix
+3000863,5AD39272,Haunted,Karaoke Kingdom,gypsy,Moscow,14:16:01,Wednesday,2026-04-08,batch_03_fix
+3000864,4DCAE3F6,Spit Me Out,Alphamama,spiritual,Saint-Petersburg,21:34:02,Wednesday,2026-04-29,batch_03_fix
+3000865,52D02CBD,Blue Glass,The Lonely Biscuits,indie,Saint-Petersburg,08:50:04,Monday,2026-04-27,batch_03_fix
+3000866,AD76A5A4,Diamond Sky - Vip,Elliot Berger,local,Saint-Petersburg,21:40:33,Monday,2026-04-06,batch_03_fix
+3000867,60161156,Crazy,Jungo,cuban,Moscow,09:53:34,Wednesday,2026-04-08,batch_03_fix
+3000868,64984318,Summer City 9,The Sailors,dub,Moscow,09:12:45,Monday,2026-04-20,batch_03_fix
+3000869,4FB97B3C,Парень,LOBODA,ruspop,Moscow,14:47:02,Monday,2026-04-06,batch_03_fix
+3000870,DA5CA5F5,На воздушном шаре,Дина Гарипова,tech,Moscow,14:04:15,Monday,2026-04-13,batch_03_fix
+3000871,8E221895,Zooded (feat. Young Black & Fat B),Luni Mofo & Isereal,classicmetal,Saint-Petersburg,08:23:02,Monday,2026-04-13,batch_03_fix
+3000872,EBB445F7,Malbeth The Seer's Words,Christopher Lee,chill,Saint-Petersburg,14:27:09,Monday,2026-04-06,batch_03_fix
+3000873,260D909C,Ganesha,Neel Dhorajiwala,slow,Moscow,21:08:52,Friday,2026-04-24,batch_03_fix
+3000874,362A4F08,Go Down Hannah,Heritage Blues Orchestra,retro,Moscow,08:26:46,Wednesday,2026-04-15,batch_03_fix
+3000875,F7729B64,One for the Team,Dag Nabbit,rhythm,Saint-Petersburg,08:34:51,Wednesday,2026-04-15,batch_03_fix
+3000876,4CC1991A,Pong,Eisenfunk,animated,Saint-Petersburg,13:25:32,Friday,2026-04-10,batch_03_fix
+3000877,D584BE6B,Friday On My Mind,The Easybeats,traditional,Moscow,14:10:59,Wednesday,2026-04-15,batch_03_fix
+3000878,0CF2FCF3,Alterspace (Rest),Jameston Thieves,idm,Moscow,13:28:03,Monday,2026-04-20,batch_03_fix
+3000879,F5A21487,Broken Leg,MC Big Fish,eastern,Saint-Petersburg,21:37:06,Friday,2026-04-24,batch_03_fix
+3000880,ED381EC2,Freestyler (Bomfunk MC's Cover),Chemistry-X,new,Moscow,14:22:12,Wednesday,2026-04-15,batch_03_fix
+3000881,D4E40565,Jasmine,Nohidea,uzbek,Saint-Petersburg,21:50:50,Friday,2026-04-17,batch_03_fix
+3000882,847389A4,Winona,DJ Boring,rock,Moscow,20:53:43,Friday,2026-05-01,batch_03_fix
+3000883,54A01EAC,On My Block,Scarface,rockalternative,Saint-Petersburg,09:54:24,Wednesday,2026-04-29,batch_03_fix
+3000884,03BB43EA,Слепая ночь,#Полосатыйрейс,rusrap,Saint-Petersburg,09:54:38,Wednesday,2026-04-15,batch_03_fix
+3000885,068F447F,MMM,Naza,posthardcore,Moscow,08:51:07,Wednesday,2026-04-22,batch_03_fix
+3000886,BE91D526,Shame On You,Town Mountain,rockabilly,Saint-Petersburg,08:48:37,Monday,2026-04-13,batch_03_fix
+3000887,7BF07AAD,All The Things She Said,Madbones,punk,Saint-Petersburg,13:34:40,Monday,2026-04-13,batch_03_fix
+3000888,14FC1EF1,Hype,Disto,mediterranean,Saint-Petersburg,14:24:57,Friday,2026-04-17,batch_03_fix
+3000889,FD6ED73C,Be Brave,Brianna Gaither,reggae,Moscow,08:29:20,Wednesday,2026-04-15,batch_03_fix
+3000890,17C96090,Хочешь,Mikaya,stonerrock,Saint-Petersburg,14:11:58,Friday,2026-05-01,batch_03_fix
+3000891,59569D4B,Dancing Queen,The Dancing Queens,breakbeat,Saint-Petersburg,13:39:23,Wednesday,2026-04-08,batch_03_fix
+3000892,E5412B73,Золото ацтеков (Кортес),Собаки Качалова,audiobook,Moscow,20:04:01,Friday,2026-04-10,batch_03_fix
+3000893,356AFE1E,It's Goin' Down (Clean),X-Ecutioners,smooth,Moscow,09:43:41,Friday,2026-04-10,batch_03_fix
+3000894,597B59C3,Challenge,Clem Leek,avantgarde,Moscow,08:06:30,Friday,2026-04-10,batch_03_fix
+3000895,5A8DCC6B,Harry Potter in 99 Seconds,Jon Cozart,death,Moscow,09:48:34,Friday,2026-04-17,batch_03_fix
+3000896,11C5C56A,Defend the Villages,Rupert Gregson-Williams,videogame,Saint-Petersburg,09:45:06,Monday,2026-04-20,batch_03_fix
+3000897,5E61C295,La muse,Kettie,folk,Saint-Petersburg,14:48:25,Friday,2026-04-10,batch_03_fix
+3000898,0B08ADB7,Last Guest List,The Whiskey Daredevils,hardcore,Saint-Petersburg,14:09:48,Monday,2026-04-20,batch_03_fix
+3000899,2686B968,По проводам,Call me Artur,rusrap,Saint-Petersburg,13:47:53,Wednesday,2026-04-08,batch_03_fix
+3000900,40EC2297,Kevin's Heart,Luxury,dance,Saint-Petersburg,09:59:34,Friday,2026-04-17,batch_03_fix
+3000901,5AE4EC19,Drifting,Ginger Tunes,alternative,Moscow,14:51:41,Monday,2026-04-06,batch_03_fix
+3000902,A02AA8F3,Get It Right,Frank Turner,mediterranean,Saint-Petersburg,13:55:27,Wednesday,2026-04-15,batch_03_fix
+3000903,4FAE1B46,Boa Me,Fuse ODG,club,Moscow,13:36:17,Wednesday,2026-04-15,batch_03_fix
+3000904,C1EE7A76,Смешно,АДО,urban,Saint-Petersburg,13:11:06,Wednesday,2026-04-08,batch_03_fix
+3000905,5A87C467,The Spark,Devanation,lounge,Moscow,13:22:08,Monday,2026-04-06,batch_03_fix
+3000906,17C88065,GO GETTA,Bexey,hiphop,Saint-Petersburg,13:34:00,Monday,2026-04-06,batch_03_fix
+3000907,012B48B6,Stand Up For Love (2005 World Children's Day Anthem),Destiny's Child,pop,Saint-Petersburg,13:01:54,Wednesday,2026-04-15,batch_03_fix
+3000908,9F0F872E,Amarantine,Baby Music from I'm In Records,action,Moscow,13:31:13,Monday,2026-04-27,batch_03_fix
+3000909,05AB9274,Бестия,MYSELF,dnb,Moscow,20:55:25,Wednesday,2026-04-15,batch_03_fix
+3000910,A45E2F52,Rainy Season,Painted Water,broadway,Moscow,09:37:54,Monday,2026-04-06,batch_03_fix
+3000911,4C23BB88,Winter Night 27,Old Strangers,teen,Saint-Petersburg,21:16:14,Friday,2026-05-01,batch_03_fix
+3000912,59EE68C5,Feel It Still,Panem. The Land,korean,Moscow,14:53:41,Wednesday,2026-04-22,batch_03_fix
+3000913,C6482D36,Song for Melody Conway,Steve Dafoe - Songwriter,folk,Saint-Petersburg,14:54:27,Wednesday,2026-04-08,batch_03_fix
+3000914,CD4742F9,Something,Lounge Aura,tatar,Saint-Petersburg,08:22:46,Friday,2026-04-10,batch_03_fix
+3000915,986024A8,Never Too Tired to Love,Clav,dnb,Moscow,09:14:05,Friday,2026-04-24,batch_03_fix
+3000916,519F4105,Paint It Black 2018,Seigo,electronic,Saint-Petersburg,08:52:12,Monday,2026-04-27,batch_03_fix
+3000917,8826EB91,Somewhere Only We Know,Somewhere Only We Know,disco,Saint-Petersburg,21:37:58,Wednesday,2026-04-08,batch_03_fix
+3000918,C817515B,Fine Without You,Shawn Davis,dance,Saint-Petersburg,20:08:01,Friday,2026-04-17,batch_03_fix
+3000919,E625E9A2,Paper Dance 29,Black Foxes,soul,Moscow,09:51:05,Friday,2026-05-01,batch_03_fix
+3000920,24F3E2DB,Nasıl Mutluluklar Dilerim (feat. İsmail Yk),Erkam Aydar,pop,Saint-Petersburg,08:00:26,Friday,2026-04-10,batch_03_fix
+3000921,6D9CEB4B,Teenage Mutant Ninja Turtles,Vitamin 8 Bit,soundtrack,Saint-Petersburg,21:18:55,Wednesday,2026-04-15,batch_03_fix
+3000922,BA0B461D,Звёзды 3000,Смысловые Галлюцинации,jazz,Moscow,13:02:57,Monday,2026-04-27,batch_03_fix
+3000923,6FFEBD91,Старуха покупает капусту,Евгений Весник,rnb,Moscow,08:58:44,Monday,2026-04-13,batch_03_fix
+3000924,20AE6278,Boedo,Julio De Caro,gitarre,Moscow,14:15:47,Wednesday,2026-04-15,batch_03_fix
+3000925,081403F8,Знойный Истамбул,Кар-Мэн,orchestral,Saint-Petersburg,21:56:07,Friday,2026-04-17,batch_03_fix
+3000926,A2F35716,Carolans Welcome,St. Patrick’s Day,cantautori,Saint-Petersburg,20:03:14,Wednesday,2026-04-29,batch_03_fix
+3000927,BB1B240C,Let Me Live,BackWordz,numetal,Moscow,08:32:02,Friday,2026-04-17,batch_03_fix
+3000928,1CEE283A,Love,Rosey,türk,Moscow,09:35:38,Wednesday,2026-04-15,batch_03_fix
+3000929,A1FF0528,Angels We Have Heard On High,Sixpence None The Richer,thrash,Saint-Petersburg,08:46:46,Wednesday,2026-04-29,batch_03_fix
+3000930,409F3C82,Романс,Егише Гаспарян,sound,Moscow,09:50:44,Monday,2026-04-06,batch_03_fix
+3000931,521C40A6,Çok Ama Çok,Sinan Özen,folkmetal,Moscow,08:55:32,Wednesday,2026-04-15,batch_03_fix
+3000932,5FDC8E43,Не добро пожаловать,Скриптонит,nu,Moscow,13:15:33,Monday,2026-04-20,batch_03_fix
+3000933,FB70A87B,Bailando,BT Band,miscellaneous,Saint-Petersburg,08:35:36,Wednesday,2026-04-08,batch_03_fix
+3000934,1606722F,Poor Boy Blues,Chet Atkins,thrash,Moscow,20:31:28,Monday,2026-04-06,batch_03_fix
+3000935,D44BC8EF,The Gay Bar,Fungus Inc.,broadway,Moscow,13:17:42,Friday,2026-05-01,batch_03_fix
+3000936,DF502266,Neben dir,Josi,electronic,Moscow,14:29:52,Wednesday,2026-04-22,batch_03_fix
+3000937,F0516E17,Shitsui – Despair [from Naruto Shippuuden],Bird of Pray,chill,Moscow,20:58:16,Wednesday,2026-04-15,batch_03_fix
+3000938,86574D48,Distant Heart 38,The Giants,conjazz,Saint-Petersburg,09:35:43,Monday,2026-04-27,batch_03_fix
+3000939,7241E4AD,Paper Waves 60,Silver Foxes,miscellaneous,Saint-Petersburg,13:57:32,Wednesday,2026-04-08,batch_03_fix
+3000940,B996A95D,Позитив,Lojaz,rusrap,Saint-Petersburg,08:38:04,Monday,2026-04-06,batch_03_fix
+3000941,792E09FF,Jag kunde inte bry mig mindre,Afasi & Filthy,techno,Saint-Petersburg,21:21:08,Monday,2026-04-06,batch_03_fix
+3000942,A535DC43,Fatal Fantasy,Music Junkies,classical,Saint-Petersburg,13:51:49,Monday,2026-04-06,batch_03_fix
+3000943,FB74578F,Love and Hate,Stelartronic,avantgarde,Moscow,20:03:43,Friday,2026-04-17,batch_03_fix
+3000944,7A3D8DA1,My Destiny Coming To Pass,Sirenia,samba,Saint-Petersburg,13:42:45,Friday,2026-04-10,batch_03_fix
+3000945,CC67CEFF,Om Parama,Sudha,new,Saint-Petersburg,13:07:27,Wednesday,2026-04-29,batch_03_fix
+3000946,11C779C3,Дружба,VSEMOJNO,tropical,Moscow,20:17:39,Monday,2026-04-20,batch_03_fix
+3000947,D5A275D2,Кап-кап-кап (Маруся молчит и слезы льёт),Борис Кузнецов Лев Полосин,leftfield,Moscow,13:21:40,Monday,2026-04-20,batch_03_fix
+3000948,8A0F3563,Fantômes,Patrick Podage & Clara Gostynski feat. Clara Gostynski,soul,Moscow,20:39:37,Monday,2026-04-27,batch_03_fix
+3000949,6E288C69,Приведение,Василий Лобода,techno,Moscow,09:35:05,Friday,2026-04-17,batch_03_fix
+3000950,F702E08E,Jingle Bells,Hampton the Hamster,epicmetal,Saint-Petersburg,09:45:29,Monday,2026-04-20,batch_03_fix
+3000951,E1E55339,Digisnort,Beat Bizarre,inspirational,Moscow,14:10:19,Friday,2026-04-10,batch_03_fix
+3000952,ED8D546F,Lilli's Dream,Roza Terenzi,tango,Moscow,08:43:39,Monday,2026-04-27,batch_03_fix
+3000953,B6708BD9,UNDO -8years later-,COOL JOKE,gangsta,Moscow,20:37:17,Wednesday,2026-04-29,batch_03_fix
+3000954,2CB58E65,Closer,The Tiny,newage,Saint-Petersburg,09:33:53,Wednesday,2026-04-22,batch_03_fix
+3000955,1BAAD277,I'm Living,Sizzla,electronic,Saint-Petersburg,08:35:44,Wednesday,2026-04-15,batch_03_fix
+3000956,8FE3DC81,Aşk,Candan Erçetin,miscellaneous,Saint-Petersburg,21:53:25,Monday,2026-04-27,batch_03_fix
+3000957,C0A0DED7,Sunny,Musica Disco,leftfield,Saint-Petersburg,21:36:09,Friday,2026-04-17,batch_03_fix
+3000958,3B2E84C9,Do You Really Need Me,K.B. CAPS,triphop,Moscow,09:13:04,Friday,2026-05-01,batch_03_fix
+3000959,213461A2,Voci dal fiume,Giorgio Gaslini Quartet,mood,Moscow,13:00:01,Wednesday,2026-04-22,batch_03_fix
+3000960,CF54283A,Overtime,Thulani,videogame,Saint-Petersburg,14:45:46,Friday,2026-04-10,batch_03_fix
+3000961,77316CCB,Dame Banda,Bavarotty,videogame,Moscow,13:06:25,Monday,2026-04-13,batch_03_fix
+3000962,9FAF9278,Я тебе не верю,Varda,ruspop,Saint-Petersburg,09:53:57,Friday,2026-04-10,batch_03_fix
+3000963,4EFDF1DF,Northern Light Dance,Sebalter,pop,Moscow,20:13:59,Friday,2026-04-24,batch_03_fix
+3000964,600C0444,Lost City 98,Silver Giants,tango,Moscow,14:36:00,Monday,2026-04-13,batch_03_fix
+3000965,9A9E39A0,Carmen: Act II - XII. Jose: ''The Flower You Had Thrown Me Stayed With Me in My Cell Withered and Dried This Flower Still Held Its Sweet Fragrance'',Sir Thomas Beecham,korean,Moscow,20:26:22,Wednesday,2026-04-22,batch_03_fix
+3000966,6A385493,Ah Yeah,DJ Logic,inspirational,Moscow,14:24:44,Wednesday,2026-04-15,batch_03_fix
+3000967,C7D39869,Странное видео,БИО,ambient,Moscow,21:48:23,Monday,2026-04-13,batch_03_fix
+3000968,15A5F070,Always On My Mind,Mike Mago,dance,Saint-Petersburg,08:37:07,Wednesday,2026-04-08,batch_03_fix
+3000969,32FA8D38,Как ты можешь,Tairyfale,eastern,Saint-Petersburg,09:07:03,Friday,2026-04-24,batch_03_fix
+3000970,4E9EABD4,Feel Alive,Osaka Rising,alternative,Saint-Petersburg,08:31:02,Wednesday,2026-04-08,batch_03_fix
+3000971,890D8E3B,Minuet,Луиджи Родольфо Боккерини,indie,Moscow,14:09:49,Wednesday,2026-04-29,batch_03_fix
+3000972,CE8C0769,Scheol,Sakuzyo,bigroom,Moscow,14:03:20,Friday,2026-05-01,batch_03_fix
+3000973,B93ECAC9,Velvet Road 98,Little Wolves,christmas,Saint-Petersburg,14:00:53,Monday,2026-04-20,batch_03_fix
+3000974,63600A89,Winter River 38,Young Comets,rusrock,Moscow,13:29:31,Monday,2026-04-06,batch_03_fix
+3000975,19779E2C,Te Boté,Karen Méndez,relax,Saint-Petersburg,20:17:15,Monday,2026-04-06,batch_03_fix
+3000976,FC41DFD1,Subwoofer,Syncrotek,spiritual,Saint-Petersburg,20:16:58,Wednesday,2026-04-08,batch_03_fix
+3000977,778402E4,All I Want for Christmas Dear Is You,Travis Tritt,romance,Moscow,08:41:30,Friday,2026-04-17,batch_03_fix
+3000978,48F5DD05,Fuckin' Problems,Xavier Dunn,alternative,Saint-Petersburg,20:08:12,Friday,2026-05-01,batch_03_fix
+3000979,8B57155F,Momento,Mambo Brothers,southern,Saint-Petersburg,13:07:04,Monday,2026-04-20,batch_03_fix
+3000980,A5CEFE1F,Tu Boca Loca,Badi,brazilian,Saint-Petersburg,09:48:42,Monday,2026-04-20,batch_03_fix
+3000981,C1F83036,Everything You Meant to Me,Kita Klane,pop,Saint-Petersburg,09:59:10,Monday,2026-04-13,batch_03_fix
+3000982,1B3DB380,Hatha Yoga Pt.1 - Dynamic Warm Up,Yoga Class,africa,Saint-Petersburg,09:12:16,Friday,2026-04-17,batch_03_fix
+3000983,353EBEF5,Fighting For My Love,Nil Lara,jazz,Saint-Petersburg,13:00:31,Friday,2026-04-24,batch_03_fix
+3000984,3621A98C,We Will Rock You,Remix,teen,Moscow,09:08:16,Wednesday,2026-04-08,batch_03_fix
+3000985,4B0B9096,Amazing Grace,Massed Bands & Pipes of Army Regiments,celtic,Saint-Petersburg,21:48:55,Monday,2026-04-20,batch_03_fix
+3000986,5BA3465C,Новогодний снег,Максим Аверин,piano,Saint-Petersburg,09:43:13,Wednesday,2026-04-15,batch_03_fix
+3000987,EE39530A,Golden Season 31,Young Sailors,Rock ,Saint-Petersburg,14:28:43,Wednesday,2026-04-29,batch_03_fix
+3000988,CCC061D6,Flohzirkus,Samsas Traum,punk,Saint-Petersburg,09:41:07,Friday,2026-05-01,batch_03_fix
+3000989,5A56312A,Bitches,DJ Isaac,eastern,Saint-Petersburg,21:36:04,Wednesday,2026-04-15,batch_03_fix
+3000990,28ECB73C,So Fine,Howard Johnson,chill,Saint-Petersburg,14:20:17,Friday,2026-04-24,batch_03_fix
+3000991,40D1DA5B,Warped,Blackfoot,urban,Moscow,20:56:24,Monday,2026-04-27,batch_03_fix
+3000992,43D6E0E9,Mother,Trevor Hall,singer,Saint-Petersburg,08:36:52,Wednesday,2026-04-15,batch_03_fix
+3000993,95D826AE,Give Me Tonight,Shannon,conjazz,Moscow,09:46:24,Wednesday,2026-04-29,batch_03_fix
+3000994,32E5AA18,Мысли о тебе,Christina Luck,black,Moscow,13:04:31,Monday,2026-04-27,batch_03_fix
+3000995,EACC662B,When Then Sun Goes Down,Steve Allen & Callaway,club,Saint-Petersburg,13:43:26,Friday,2026-04-10,batch_03_fix
+3000996,A5DF9920,Píldoras del Abuelo,Los Piojos,latin,Saint-Petersburg,14:41:31,Friday,2026-04-17,batch_03_fix
+3000997,AD4AE6B5,Summer Dance 38,Royal Lights,tradjazz,Moscow,20:54:52,Monday,2026-04-13,batch_03_fix
+3000998,3F306309,El son de la negra,Mariachi Vargas De Tecalitlan,russian,Moscow,20:20:41,Friday,2026-04-10,batch_03_fix
+3000999,EC4C9D09,Most Famous,God Father,urban,Moscow,20:13:48,Friday,2026-04-10,batch_03_fix
+3001000,9EA07453,Los Gomez,Vamos A La Playa,Rock ,Saint-Petersburg,20:53:39,Friday,2026-04-17,batch_03_fix
+3001001,557F65AE,The Snowy Path,Altan,uzbek,Moscow,08:48:16,Monday,2026-04-27,batch_03_fix
+3001002,AE1A4363,Slow Story 64,Royal Comets,house,Moscow,08:04:29,Wednesday,2026-04-22,batch_03_fix
+3001003,A120D5DA,Shape of You,Austin Awake,frankreich,Moscow,09:06:42,Friday,2026-04-24,batch_03_fix
+3001004,AEEDE6D8,Your Only Friend,Phuture,electronic,Saint-Petersburg,20:46:53,Friday,2026-04-24,batch_03_fix
+3001005,58FF2AE7,Fly,Nanibi,dancehall,Moscow,14:48:50,Monday,2026-04-27,batch_03_fix
+3001006,9679620D,Dead End Generation,Arch Rivals,rusrap,Saint-Petersburg,13:55:38,Monday,2026-04-27,batch_03_fix
+3001007,39A9337D,Befelius,Temporary Unknown,korean,Moscow,14:57:14,Monday,2026-04-20,batch_03_fix
+3001008,22954D72,LoveBreak,Melosense,blues,Moscow,08:29:35,Wednesday,2026-04-15,batch_03_fix
+3001009,3E0C8493,Main Shair To Nahin,Raj Kapoor,industrial,Moscow,08:48:57,Friday,2026-04-24,batch_03_fix
+3001010,173D7980,Bottle,Baboop,dance,Saint-Petersburg,09:08:34,Wednesday,2026-04-22,batch_03_fix
+3001011,C53508C2,Turn the Beat Around,2011 The Workout Heroes,international,Moscow,20:27:52,Monday,2026-04-20,batch_03_fix
+3001012,B7A0A06D,Chicago,Alex Neuret,eurofolk,Moscow,13:44:20,Wednesday,2026-04-29,batch_03_fix
+3001013,2104AE3E,I Need Water,Colin Linden,blues,Saint-Petersburg,13:54:48,Monday,2026-04-13,batch_03_fix
+3001014,A4644B8E,Нас Качает Бас,Чёрно-Белый Шум,rnr,Moscow,14:06:39,Monday,2026-04-20,batch_03_fix
+3001015,3834D781,World Go Crazy,Two-9,rap,Moscow,21:36:41,Friday,2026-04-24,batch_03_fix
+3001016,B05E05A8,Ищу тебя,Чолпон Талипбек,pop,Saint-Petersburg,20:05:20,Wednesday,2026-04-15,batch_03_fix
+3001017,E82F6328,Easy,Five Foot Frog,hard'n'heavy,Moscow,14:53:43,Friday,2026-04-17,batch_03_fix
+3001018,19EC63E0,Neon Light 95,Old Strangers,oceania,Moscow,13:11:48,Wednesday,2026-04-15,batch_03_fix
+3001019,1F32CA1A,Somebody,SOVI,rusrock,Saint-Petersburg,08:15:22,Monday,2026-04-13,batch_03_fix
+3001020,0914EBB0,Por Una Cabeza,Camerata Latina,nu,Moscow,09:54:53,Wednesday,2026-04-29,batch_03_fix
+3001021,A18AD406,One's 4 da Money,Shyheim,swing,Saint-Petersburg,13:58:23,Wednesday,2026-04-15,batch_03_fix
+3001022,F5B8AD44,California Sun '65,The Rivieras,rock,Moscow,20:17:10,Wednesday,2026-04-29,batch_03_fix
+3001023,D38AE5DB,Breakthrough,Climaxx,soul,Moscow,10:35:09,Wednesday,2026-04-08,batch_03_fix
+3001024,8F8427F9,Perfect,Fairground Attraction,rock,Saint-Petersburg,08:02:53,Monday,2026-04-13,batch_03_fix
+3001025,F5A54CAC,Burden,Höneybear,mpb,Moscow,13:59:56,Friday,2026-04-10,batch_03_fix
+3001026,5C5094A0,Symphony No. 3 in C Minor Op. 43: Introduction,Владимир Федосеев,classical,Saint-Petersburg,09:06:13,Friday,2026-05-01,batch_03_fix
+3001027,1382220A,Rachel In Trance (Maximum Cut),Zymotix,avantgarde,Moscow,13:30:08,Wednesday,2026-04-15,batch_03_fix
+3001028,486D0CEE,Цаца,Oknarossa,documentary,Saint-Petersburg,09:09:06,Wednesday,2026-04-08,batch_03_fix
+3001029,8F095529,Paper Dance 29,Black Foxes,cantautori,Saint-Petersburg,08:23:00,Friday,2026-05-01,batch_03_fix
+3001030,158F4E42,All We Can Do Is,Deerivee,dance,Saint-Petersburg,14:52:57,Friday,2026-04-17,batch_03_fix
+3001031,DDC6D6EA,You Are Killing Me,You Killing Me,dance,Saint-Petersburg,14:10:59,Friday,2026-04-10,batch_03_fix
+3001032,EF8B01A4,Are You Ready,Cat Sisters' Swing,film,Moscow,13:20:30,Wednesday,2026-04-15,batch_03_fix
+3001033,42E34BBE,Далеко не факт,НИККИ,rancheras,Moscow,08:06:02,Monday,2026-04-27,batch_03_fix
+3001034,EAAD437F,Jungle,JayDaYoungan,hiphop,Saint-Petersburg,13:57:05,Wednesday,2026-04-22,batch_03_fix
+3001035,555BB77C,Sea Sex & Sun,Antoine Delvig,dance,Saint-Petersburg,08:09:26,Friday,2026-05-01,batch_03_fix
+3001036,EC4F1775,Devil Devil,Milck,meditative,Saint-Petersburg,14:18:18,Wednesday,2026-04-15,batch_03_fix
+3001037,BFB8D504,Hey Joe,Body Count,pop,Saint-Petersburg,21:38:03,Friday,2026-04-17,batch_03_fix
+3001038,496809FD,Мой рок,Басота,fitness,Saint-Petersburg,14:40:21,Wednesday,2026-04-15,batch_03_fix
+3001039,22F8E60B,Interstellar Flight,Intersigno,sertanejo,Moscow,13:09:40,Friday,2026-04-17,batch_03_fix
+3001040,6E7A2FAB,Got It Bad,Maverick,metal,Saint-Petersburg,21:08:47,Wednesday,2026-04-29,batch_03_fix
+3001041,9A6CE8DD,Horses,Broken Social Scene,soundtrack,Saint-Petersburg,13:13:14,Wednesday,2026-04-22,batch_03_fix
+3001042,4BCD4970,Hang Up Your Hang Ups [Extended],Paul Woolford,ambient,Saint-Petersburg,20:40:18,Monday,2026-04-13,batch_03_fix
+3001043,FDBC3011,Torch Lights,D.c. soulplusmind,trance,Moscow,13:20:18,Monday,2026-04-20,batch_03_fix
+3001044,B77CEB78,dRuGz,Willow,experimental,Moscow,14:21:53,Monday,2026-04-27,batch_03_fix
+3001045,9A68A7A4,Девочка вода,NIIKIITIIИ,vocal,Moscow,08:31:02,Monday,2026-04-06,batch_03_fix
+3001046,77316CCB,Beowulf,Baba Brinkman,minimal,Moscow,14:21:10,Wednesday,2026-04-08,batch_03_fix
+3001047,FCF6BAAD,Writing on the Wall,2-4 Grooves,christian,Moscow,08:03:56,Monday,2026-04-27,batch_03_fix
+3001048,2B4C8655,"Marta: ""M' apparì tutt' amor""",Aureliano Pertile,classical,Saint-Petersburg,13:52:20,Friday,2026-05-01,batch_03_fix
+3001049,273689A0,Glory,The Marc VW Allstars,rnb,Moscow,08:01:35,Friday,2026-04-24,batch_03_fix
+3001050,5E4C1538,Капитал / Номинал,Oyboiglebasty,retro,Saint-Petersburg,21:24:35,Wednesday,2026-04-22,batch_03_fix
+3001051,4FA69204,Another Good Time,Hell Or Highwater,rock,Moscow,20:20:08,Friday,2026-04-10,batch_03_fix
+3001052,4BFA8998,Instastories,N'ZA,tech,Saint-Petersburg,14:42:06,Monday,2026-04-13,batch_03_fix
+3001053,CFD70416,Colors,Serge Legran,european,Moscow,20:55:03,Monday,2026-04-27,batch_03_fix
+3001054,5EEFD3A7,We Are the World,Smooth Criminals,bluegrass,Saint-Petersburg,14:08:08,Wednesday,2026-04-29,batch_03_fix

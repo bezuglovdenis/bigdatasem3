@@ -1,0 +1,9 @@
+# Необязательно: PostgreSQL в Docker (если не хотите ставить его на систему). DuckDB сервера не требует.
+services:
+  postgres:
+    image: postgres:16
+    environment: {POSTGRES_USER: postgres, POSTGRES_PASSWORD: postgres, POSTGRES_DB: music_dwh}
+    ports: ["5432:5432"]
+    volumes: [pg_data:/var/lib/postgresql/data]
+volumes:
+  pg_data:

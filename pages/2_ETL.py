@@ -51,7 +51,7 @@ if st.button("Обновить"):
             SELECT 'src' AS layer, count(*) AS rows FROM src.music_tracks
             UNION ALL SELECT 'stg', count(*) FROM stg.music_tracks
             UNION ALL SELECT 'ods', count(*) FROM ods.music_tracks
-            UNION ALL SELECT 'dds.fact_listening', count(*) FROM dds.fact_listening"""),
+            UNION ALL SELECT 'dds.listenings', count(*) FROM dds.listenings"""),
             hide_index=True)
     except Exception as exc:  # noqa: BLE001
         st.error(exc)
