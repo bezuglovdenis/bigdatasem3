@@ -5,7 +5,7 @@ from sqlalchemy import text
 
 from modules.db import get_engine, run_sql_file
 
-SQL_FILES = ["00_meta.sql", "01_source_staging.sql", "02_ods.sql", "03_dds.sql", "05_mart.sql"]
+SQL_FILES = ["00_meta.sql", "01_source_staging.sql", "02_ods.sql", "03_dds.sql", "05_mart.sql", "07_dq_checks.sql"]
 
 
 def init_db() -> None:

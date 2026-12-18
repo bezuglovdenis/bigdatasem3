@@ -1,8 +1,9 @@
-streamlit>=1.40
-pandas>=2.2.3
+streamlit==1.40.2
+pandas==2.2.3
 numpy>=1.26
-plotly>=5.24
-sqlalchemy>=2.0.36
-psycopg2-binary>=2.9.10
+plotly==5.24.1
+sqlalchemy==2.0.36
+psycopg2-binary==2.9.10
 duckdb>=1.0
-pytest>=8.3
+jinja2>=3.1
+pytest==8.3.3

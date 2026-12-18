@@ -7,6 +7,9 @@
     python -m modules.pipeline transfer        # витрина PostgreSQL -> DuckDB + проверка соответствия
     python -m modules.pipeline check           # проверка идемпотентности повторной загрузки периода
     python -m modules.pipeline verify          # самопроверка: pandas-очистка vs фактический ODS
+    python -m modules.pipeline dq-init         # создать/обновить объекты контроля качества (без пересоздания DDS)
+    python -m modules.pipeline dq              # запуск автоматизированных проверок качества (весь объём данных)
+    python -m modules.pipeline dq-demo         # сценарий: проверки до/после внесения нарушений (4 запуска)
     python -m modules.pipeline all             # всё по порядку
 """
 from __future__ import annotations
@@ -124,8 +127,17 @@ def main(cmd: str) -> None:
         print(check_idempotency(r["lo"], r["hi"]))
     elif cmd == "verify":
         res = verify(); print(res.to_string()); print("ВСЁ СОВПАДАЕТ" if res["совпадает"].all() else "ЕСТЬ РАСХОЖДЕНИЯ")
+    elif cmd == "dq-init":
+        from modules import dq_checks
+        dq_checks.install(); print("объекты контроля качества созданы/обновлены")
+    elif cmd == "dq":
+        from modules import dq_checks
+        dq_checks.install(); dq_checks.print_run(dq_checks.run_checks(label="Плановый запуск (весь объём данных)"))
+    elif cmd == "dq-demo":
+        from modules import dq_demo
+        dq_demo.demo()
     elif cmd == "all":
-        etl.init_db(); main("generate"); main("base"); main("batches"); main("transfer"); main("check"); main("verify")
+        etl.init_db(); main("generate"); main("base"); main("batches"); main("transfer"); main("check"); main("verify"); main("dq")
     else:
         print(__doc__)
 

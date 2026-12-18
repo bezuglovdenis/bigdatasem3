@@ -186,7 +186,6 @@ BEGIN
     CREATE UNIQUE INDEX ON tmp_pairs (artist_id, track_id);
     ANALYZE tmp_pairs;
 
-    -- пары, которых нет в ODS
     DELETE FROM dds.performances p
     WHERE p.performance_id IN (
         SELECT p2.performance_id
@@ -195,7 +194,6 @@ BEGIN
         WHERE x.track_id IS NULL);
     GET DIAGNOSTICS v_n = ROW_COUNT; v_rm := v_rm + v_n;
 
-    -- пары, у которых трек больше никто не слушает
     DELETE FROM dds.performances p
     WHERE NOT EXISTS (SELECT 1 FROM dds.listenings l WHERE l.track_id = p.track_id);
     GET DIAGNOSTICS v_n = ROW_COUNT; v_rm := v_rm + v_n;
